@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Walk the gym, Kilo in Al Quoz</title>
+<meta name="description" content="Walk through the Kilo strength gym in 3D. Stop at nine machines, see how each one moves and collect your first workout.">
+<meta name="theme-color" content="#0a0a0c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23b80d24'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23d8d8d8'/%3E%3Ccircle cx='16' cy='16' r='2' fill='%23141414'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="/assets/gym-floor-DUZRp0ih.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="modulepreload" crossorigin href="/assets/chat-Cil6UWxW.js">
+  <link rel="modulepreload" crossorigin href="/assets/site-D3AB8abn.js">
+  <link rel="modulepreload" crossorigin href="/assets/three.module-BrQ99DS8.js">
+  <link rel="modulepreload" crossorigin href="/assets/stage-DE9Tadad.js">
+  <link rel="stylesheet" crossorigin href="/assets/chat-D3emhkbM.css">
+  <link rel="stylesheet" crossorigin href="/assets/site-DqxkPDZA.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-DvTstiRI.css">
+</head>
+<body class="on-photo floor-page">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="logo" href="/gym/" aria-label="Kilo, home">Kilo</a>
+  <nav class="links" aria-label="Main"><a href="/gym/floor/" aria-current="page">Walk the gym</a><a href="/gym/classes/">Classes and coaches</a><a href="/gym/membership/">Membership</a><a href="/gym/#find-us">Find us</a></nav>
+  <button class="btn small" type="button" data-visit>Book a first visit</button>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Phone"><a href="/gym/floor/" aria-current="page">Walk the gym</a><a href="/gym/classes/">Classes and coaches</a><a href="/gym/membership/">Membership</a><a href="/gym/#find-us">Find us</a></nav></details>
+</header>
+
+<main id="main">
+  <section class="walk" id="walk" aria-label="Walk through the gym">
+    <div class="view" id="view">
+      <div class="stage" id="stage"></div>
+      <img class="still" id="still" src="/img/gym/floor.webp" width="1600" height="900" alt="">
+      <div class="welcome" id="welcome">
+        <h1>Walk the floor</h1>
+        <p>Nine machines, one easy lap. Scroll to walk, drag to look around.</p>
+        <button class="btn light" type="button" id="go" disabled>Opening the doors</button>
+      </div>
+      <aside class="card gone" id="card" aria-label="This machine" inert>
+        <div class="card-body" id="card-body"></div>
+        <div class="card-nav">
+          <button type="button" id="prev" aria-label="Previous machine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></button>
+          <button type="button" id="next"><span id="next-name"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg></button>
+        </div>
+      </aside>
+      <div class="plan-map gone" id="plan-map">
+        <svg viewBox="-11.4 -5.6 22.8 11.2" aria-hidden="true" id="plan-svg"></svg>
+        <div id="spots"></div>
+      </div>
+      <button class="map-btn gone" type="button" id="map-btn" aria-expanded="false" aria-controls="plan-map">Floor plan</button>
+      <p class="sr" role="status" id="where-status"></p>
+    </div>
+  </section>
+
+  <section class="workout" id="workout" aria-labelledby="workout-h">
+    <div class="wrap workout-in">
+      <div>
+        <h2 id="workout-h">Your first workout</h2>
+        <p id="workout-text"></p>
+        <div class="workout-go" id="workout-go"></div>
+      </div>
+      <ul class="picks" id="picks"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <p class="concept">Photos from Unsplash. Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The business, prices and availability are made up. <a href="/">See all demos</a></p>
+</div><nav class="legal-links" aria-label="Policies"><a href="/gym/privacy/">Privacy policy</a><a href="/gym/terms/">Terms</a><a href="/gym/cookies/">Cookies</a><a href="/gym/rules/">Gym rules</a></nav>
+</footer>
+<a class="demo-tag" href="/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>

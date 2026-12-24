@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sadaf, homes on the Abu Dhabi waterfront</title>
+<meta name="description" content="A concept site for an off-plan tower. Pick a floor in 3D, stand on its balcony and see when each payment is due.">
+<meta name="theme-color" content="#13213f">
+<link rel="preload" as="image" href="/assets/skyline-BWwaHpa-.webp" media="(orientation:landscape)" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/skyline-mobile-CoIXMHkb.webp" media="(orientation:portrait)" fetchpriority="high">
+  <script type="module" crossorigin src="/assets/tower-DNcZ9-Pl.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/preload-helper-BlTxHScW.js">
+  <link rel="modulepreload" crossorigin href="/assets/three.module-BrQ99DS8.js">
+  <link rel="modulepreload" crossorigin href="/assets/stage-DE9Tadad.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="modulepreload" crossorigin href="/assets/chat-Cil6UWxW.js">
+  <link rel="modulepreload" crossorigin href="/assets/BufferGeometryUtils-CX-A-Q-n.js">
+  <link rel="stylesheet" crossorigin href="/assets/chat-D3emhkbM.css">
+  <link rel="stylesheet" crossorigin href="/assets/tower-DgYNAi6D.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-DvTstiRI.css">
+</head>
+<body>
+<a class="skip" href="#choose">Skip to the homes</a>
+<header class="top" id="top">
+  <a class="mark" href="#top">Sadaf</a>
+  <nav class="links" aria-label="Main"><a href="#build">The build</a><a href="#choose">Homes</a><a href="#plan">Floor plans</a><a href="#pay">Payments</a><a href="#levels">Amenities</a></nav>
+  <a class="btn small" href="#visit">Book a viewing</a>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Phone menu"><a href="#build">The build</a><a href="#choose">Homes</a><a href="#plan">Floor plans</a><a href="#pay">Payments</a><a href="#levels">Amenities</a><a href="#visit">Book a viewing</a></nav></details>
+</header>
+
+<main>
+<div class="world" id="world-track" data-page="home build homes">
+  <div class="stage" id="world"><picture><source media="(orientation:portrait)" srcset="/assets/skyline-mobile-CoIXMHkb.webp"><img src="/assets/skyline-BWwaHpa-.webp" fetchpriority="high" alt="Sadaf tower at dusk by the marina"></picture></div>
+  <div class="over">
+    <section data-page="home" class="hero" aria-labelledby="h-hero">
+      <div class="hero-text">
+        <h1 id="h-hero">Life on the<br>waterfront</h1>
+        <p>Explore 48 floors above Abu Dhabi’s marina. Pick a home and step out onto the balcony.</p>
+        <div class="row"><a class="btn" href="#choose">Choose a home</a><a class="btn ghost" href="#build">See the build</a></div>
+      </div>
+      <div class="dial">
+        <label for="hour">Time of day <output id="hour-out" for="hour">18:33</output></label>
+        <input id="hour" type="range" min="6" max="21" step="0.05" value="18.55">
+      </div>
+    </section>
+
+    <section data-page="build" class="build" id="build" aria-labelledby="h-build">
+      <div class="pin">
+        <div class="card" id="build-card">
+          <h2 id="h-build">You pay as it goes up</h2>
+          <p class="when" id="b-when">March 2027</p>
+          <h3 id="b-title">You reserve</h3>
+          <p id="b-text">The plot is ready and your home is held in your name.</p>
+          <p class="due"><b id="b-due">10%</b> <span>due now, <span id="b-sum">10% paid so far</span></span></p>
+          <div class="track" id="b-track" role="group" aria-label="Building stages"></div>
+          <div class="row steps"><button class="btn line" id="b-back" type="button">Back</button><button class="btn" id="b-next" type="button">Next stage</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section data-page="homes" class="choose" id="choose" aria-labelledby="h-choose">
+      <div class="pin">
+        <div class="card" id="choose-card">
+          <h2 id="h-choose">Open any floor</h2>
+          <div class="floor"><label for="floor">Floor <output id="floor-out" for="floor">30</output></label><input id="floor" type="range" min="3" max="48" step="1" value="30"></div>
+          <fieldset><legend>Looking at</legend><div class="seg" id="facing"></div></fieldset>
+          <fieldset><legend>Size</legend><div class="seg" id="type"></div></fieldset>
+          <p class="result" aria-live="polite"><b id="c-price"></b><span id="c-detail"></span></p>
+          <div class="row"><button class="btn" id="enter" type="button">Balcony view</button><a class="btn line" href="#plan">See the plan</a></div>
+          <button class="textlink" id="ask" type="button">Ask about this home</button>
+        </div>
+        <div class="inside" id="inside" hidden>
+          <p id="in-title"></p>
+          <div class="dial"><label for="hour2">Time of day <output id="hour2-out" for="hour2"></output></label><input id="hour2" type="range" min="6" max="21" step="0.05" value="17.4"></div>
+          <button class="btn" id="leave" type="button">Step back outside</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<section data-page="homes" class="plan" id="plan" aria-labelledby="h-plan">
+  <div class="plan-head"><h2 id="h-plan">Light and layout</h2>
+    <div><p id="plan-copy"></p><p id="p-sun"></p></div></div>
+  <div class="plan-stage"><div id="drawing"></div><div class="stage" id="plan3d"></div><div class="labels" id="plan-labels" aria-hidden="true"></div></div>
+  <div class="seg" id="zoom" aria-label="Focus the 3D plan" role="group" hidden></div>
+  <div class="plan-ui">
+    <fieldset><legend>Size</legend><div class="seg" id="ptype"></div></fieldset>
+    <fieldset><legend>Windows face</legend><div class="seg" id="pfacing"></div></fieldset>
+    <div class="dial"><label for="sun">Time <output id="sun-out" for="sun">16:00</output></label><input id="sun" type="range" min="6" max="18" step="0.05" value="16"></div>
+    <div class="turns"><button type="button" class="btn line" id="flat">2D plan</button><button type="button" class="btn line" id="tl" aria-label="Turn plan left">Left</button><button type="button" class="btn line" id="tr" aria-label="Turn plan right">Right</button></div>
+  </div>
+  <details class="rooms"><summary>Room sizes</summary><ul id="p-rooms"></ul></details>
+</section>
+
+<section data-page="pay" class="pay" id="pay" aria-labelledby="h-pay">
+  <div class="pay-head"><h2 id="h-pay">Half while we build, half with the keys</h2><p id="pay-for"></p></div>
+  <ol id="pay-rows"></ol>
+  <p class="note">Sample prices for this concept. Registration fees and yearly service charges are not included.</p>
+</section>
+
+<section data-page="amenities" class="levels" id="levels" aria-labelledby="h-levels">
+  <div><h2 id="h-levels">Amenities by level</h2><div id="zones"></div></div>
+  <svg id="elevation" viewBox="0 0 360 700" role="img" aria-label="Front drawing of the tower with the chosen level marked"></svg>
+</section>
+
+<section data-page="pay" class="questions" id="questions" aria-labelledby="h-q">
+  <h2 id="h-q">Before you reserve</h2>
+  <div>
+    <details open><summary>Where does my money go?</summary><p>In the UAE, off-plan payments are held in an escrow account for that one project. A live project page would show the bank, the account and the registration number here, so you can check them yourself.</p></details>
+    <details><summary>Can I own it if I’m not a UAE national?</summary><p>Foreign buyers can own homes in designated areas. A live page would name the area and the type of title.</p></details>
+    <details><summary>What if the tower is late?</summary><p>Your payments follow the building stages, so a stage that isn’t finished isn’t due. The sales contract sets the final handover date and what happens if it moves.</p></details>
+    <details><summary>Can I sell before handover?</summary><p>That depends on the contract. Many developers ask for a set share of the price to be paid first. The sales team can point you to the clause.</p></details>
+    <details><summary>Will my home look exactly like this?</summary><p>No. The model shows the shape, height, layout and light. Finishes, furniture and the city across the water are illustrations.</p></details>
+  </div>
+</section>
+
+<section data-page="visit" class="visit" id="visit" aria-labelledby="h-visit">
+  <div><h2 id="h-visit">Talk it through with someone</h2><p>Bring the home you picked. We’ll go through the plan, the payments and the contract.</p></div>
+  <form id="visit-form">
+    <fieldset><legend>How</legend><div class="seg" id="v-how"></div></fieldset>
+    <fieldset><legend>Day</legend><div class="seg" id="v-day"></div></fieldset>
+    <fieldset><legend>Time</legend><div class="seg" id="v-time"></div></fieldset>
+    <button class="btn" type="submit">Continue in chat</button>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p class="mark">Sadaf</p>
+  <p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The project, prices, dates and availability are made up. <a href="/">See all demos</a></p>
+<nav class="legal-links" aria-label="Policies"><a href="/tower/privacy/">Privacy policy</a><a href="/tower/terms/">Terms</a><a href="/tower/cookies/">Cookies</a><a href="/tower/disclaimer/">Property disclaimer</a></nav>
+</footer>
+<a class="demo-tag" href="/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>

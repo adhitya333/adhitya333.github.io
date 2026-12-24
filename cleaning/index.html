@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bayti, home cleaning in Abu Dhabi (demo)</title>
+<meta name="description" content="Tap the rooms you want cleaned and see the price and hours at once. A demo site.">
+<meta name="theme-color" content="#f3effa">
+<link rel="preload" href="/assets/onest-Dun_Rd-l.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/cleaning-CN33gXch.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="modulepreload" crossorigin href="/assets/chat-Cil6UWxW.js">
+  <link rel="stylesheet" crossorigin href="/assets/chat-D3emhkbM.css">
+  <link rel="stylesheet" crossorigin href="/assets/cleaning-D9xcDvaW.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-DvTstiRI.css">
+</head>
+<body>
+<a class="skip" href="#tap">Skip to booking</a>
+<header class="bar">
+  <a class="brand" href="/cleaning/">bayti<i></i></a>
+  <nav class="links" aria-label="Main"><a href="#tap">Tap your home</a><a href="#done">What we clean</a><a href="#promise">Our promise</a></nav>
+  <details class="menu"><summary>Menu</summary><nav><a href="#tap">Tap your home</a><a href="#done">What we clean</a><a href="#promise">Our promise</a></nav></details>
+</header>
+<main>
+  <section data-page="home" class="hero">
+    <div>
+      <h1>Come home to <em>clean.</em></h1>
+      <p>Home and deep cleaning in Abu Dhabi. Tap the rooms, see the price, pick an hour.</p>
+      <a class="btn" href="#tap">Tap your home</a>
+      <p class="from">From AED 35 an hour per cleaner. Sample price.</p>
+    </div>
+    <picture class="shot"><source media="(max-width:700px)" srcset="/img/cleaning/hero-s.webp"><img src="/img/cleaning/hero.webp" width="1200" height="900" alt="A bright living room with white sofas and morning sun" fetchpriority="high"></picture>
+  </section>
+
+  <section data-page="tap" id="tap" class="tap" aria-labelledby="tap-h">
+    <h2 id="tap-h">Tap your home</h2>
+    <p class="lead">Tap a room to have it cleaned. Tap the oven, the sofa or a window to add it.</p>
+    <div class="chips homes" role="group" aria-label="Home size"></div>
+    <div class="board">
+      <div class="paper">
+        <svg class="plan" aria-label="Floor plan"></svg>
+        <div class="paperbar"><button type="button" id="all">Clean everything</button><button type="button" id="none">Clear</button></div>
+      </div>
+      <div class="side">
+        <div class="seg" data-set="deep"><button type="button" data-v="" aria-pressed="true">Regular</button><button type="button" data-v="1" aria-pressed="false">Deep clean</button></div>
+        <div class="seg" data-set="freq"><button type="button" data-v="once" aria-pressed="true">Once<small>AED 45/h</small></button><button type="button" data-v="fortnight" aria-pressed="false">2 weeks<small>AED 40/h</small></button><button type="button" data-v="weekly" aria-pressed="false">Weekly<small>AED 35/h</small></button></div>
+        <h3>Extras</h3>
+        <div class="chips extras" role="group" aria-label="Extras"></div>
+      </div>
+    </div>
+    <div class="total" aria-live="polite">
+      <div><strong id="price">AED 0</strong><span id="time">Tap a room to start</span></div>
+      <a class="btn" href="#when" id="go">Pick a time</a>
+    </div>
+  </section>
+
+  <section data-page="when" id="when" class="when" aria-labelledby="when-h">
+    <form id="book" novalidate>
+      <h2 id="when-h">Pick a day and an hour</h2>
+      <div class="two">
+        <fieldset><legend id="month"></legend><div class="week" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div><div class="cal"></div></fieldset>
+        <fieldset><legend>We arrive between</legend><div class="chips slots"></div></fieldset>
+      </div>
+      <div class="two">
+        <fieldset><legend>Products</legend><div class="chips"><label><input type="radio" name="Products" value="yours" checked><span>I have my own</span></label><label><input type="radio" name="Products" value="ours"><span>Bring yours, AED 15</span></label></div></fieldset>
+        <fieldset><legend>Pets</legend><div class="chips"><label><input type="radio" name="Pets" value="No pets" checked><span>None</span></label><label><input type="radio" name="Pets" value="Cat"><span>Cat</span></label><label><input type="radio" name="Pets" value="Dog"><span>Dog</span></label></div></fieldset>
+        <fieldset class="wide"><legend>How do we get in?</legend><div class="chips"><label><input type="radio" name="Entry" value="Someone is home" checked><span>Someone is home</span></label><label><input type="radio" name="Entry" value="Key at reception"><span>Key at reception</span></label><label><input type="radio" name="Entry" value="Door code by phone"><span>Door code</span></label></div></fieldset>
+      </div>
+      <div class="fields">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+971 50 000 0100" required></label>
+        <label>Building and area<input name="Address" autocomplete="street-address" required></label>
+      </div>
+      <p class="err" role="alert"></p>
+      <button class="btn big" type="submit">Book this clean</button>
+    </form>
+    <div class="ok" id="ok" tabindex="-1" hidden>
+      <h2>Booked. See you soon.</h2>
+      <p id="ok-text"></p>
+      <p>This is a demo, so no one will come. <a href="/desk/" target="_blank">See what the staff receive</a></p>
+      <button class="btn" type="button" id="ask">Ask a question</button>
+    </div>
+  </section>
+
+  <section data-page="done" id="done" class="done" aria-labelledby="done-h">
+    <div>
+      <h2 id="done-h">Exactly what gets done</h2>
+      <p class="lead" id="done-note"></p>
+      <div class="list"></div>
+    </div>
+    <img src="/img/cleaning/wipe.webp" width="800" height="900" loading="lazy" alt="Hands spraying and wiping a kitchen sink">
+  </section>
+
+  <section data-page="home promise" id="promise" class="promise">
+    <img src="/img/cleaning/light.webp" width="640" height="720" loading="lazy" alt="A sunlit armchair in a clean room">
+    <div>
+      <h2>Missed a spot? We come back.</h2>
+      <p>Tell us within 24 hours and we clean it again for free. You can move or cancel a visit until 6 pm the day before.</p>
+      <button class="btn" type="button" data-chat>Ask us anything</button>
+    </div>
+  </section>
+</main>
+<footer>
+  <p class="brand">bayti<i></i></p>
+  <p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The business, prices and availability are made up. <a href="/">See all demos</a></p>
+<nav class="legal-links" aria-label="Policies"><a href="/cleaning/privacy/">Privacy policy</a><a href="/cleaning/terms/">Terms</a><a href="/cleaning/cookies/">Cookies</a><a href="/cleaning/promise/">Cleaning promise</a></nav>
+</footer>
+<a class="demo-tag" href="/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>

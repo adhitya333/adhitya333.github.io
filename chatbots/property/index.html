@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Property assistant | Verlyn demo</title>
+<meta name="description" content="A demo assistant that finds a home, compares homes and books a viewing.">
+<meta name="theme-color" content="#f3f4f0">
+<link rel="icon" href="/favicon.ico">
+<link rel="preload" href="/assets/newsreader-s-izfB6B.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/chatbots-property-C9nY_ugR.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="modulepreload" crossorigin href="/assets/session-jI2P7Aty.js">
+  <link rel="modulepreload" crossorigin href="/assets/brain-BSyR-FRo.js">
+  <link rel="modulepreload" crossorigin href="/assets/assistant-CsiOIpXi.js">
+  <link rel="stylesheet" crossorigin href="/assets/chatbots-property-Dj7KI8gS.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-DvTstiRI.css">
+</head>
+<body>
+<a class="skip" href="#text">Go to the message box</a>
+<div id="app">
+  <section id="stage" aria-label="Selected home"></section>
+  <main>
+    <header>
+      <a class="back" href="/chatbots/" aria-label="All three assistants"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 4.5L7 11l6.5 6.5"/></svg></a>
+      <div><h1>Abu Dhabi Homes</h1><span id="status">Replies at once</span></div>
+      <button id="staff" type="button">Talk to a person</button>
+    </header>
+    <nav id="brief" aria-label="Your search. Tap a part to change it" hidden></nav>
+    <div id="log" role="log" aria-live="polite" tabindex="-1"></div>
+    <form id="form"><label class="sr" for="text">Your message</label><input id="text" autocomplete="off" maxlength="300" enterkeyhint="send" placeholder="Ask about a home"><button>Send</button></form>
+    <footer><button id="restart" type="button">Start over</button><a href="/desk/" target="_blank">Open the staff desk</a></footer>
+  </main>
+</div>
+<a class="demo-tag" href="/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>

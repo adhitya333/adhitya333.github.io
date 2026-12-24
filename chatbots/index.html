@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Three chat assistants and the staff desk | Verlyn demos</title>
+<meta name="description" content="Write as a customer on one side and watch the message arrive at the staff desk on the other.">
+<meta name="theme-color" content="#d5e0e6">
+<link rel="icon" href="/favicon.ico">
+<link rel="preload" href="/assets/schibsted-Bb8VGrTG.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/chatbots-mOwj7KVU.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="stylesheet" crossorigin href="/assets/chatbots-BOU7WMuB.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-DvTstiRI.css">
+</head>
+<body>
+<header>
+  <div class="head"><a href="/">All demos</a><h1>Your customer writes. Your staff see it at once.</h1></div>
+  <div class="pick" role="group" aria-label="Choose an assistant">
+    <button type="button" data-bot="property" aria-pressed="true"><img src="/img/chatbots/c-pool.webp" alt="" width="56" height="56"><span><b>Property</b><small>Homes and viewings</small></span></button>
+    <button type="button" data-bot="shop" aria-pressed="false"><img src="/img/chatbots/s-long.webp" alt="" width="56" height="56"><span><b>Shop</b><small>Sizes, fit and orders</small></span></button>
+    <button type="button" data-bot="service" aria-pressed="false"><i aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v7H3zM7 10h10M7 17c0 1.5-1 2-2 2M12 17v3M17 17c0 1.5 1 2 2 2"/></svg></i><span><b>Service</b><small>Prices, in Arabic too</small></span></button>
+  </div>
+</header>
+<div class="sides" role="group" aria-label="Choose a side"><button type="button" data-side="customer" aria-pressed="true">Customer</button><button type="button" data-side="staff" aria-pressed="false">Staff<em id="new" hidden>1</em></button></div>
+<main>
+  <section class="customer" aria-label="Customer side">
+    <div class="label"><h2>Your customer</h2><a id="full" href="./property/">Full screen</a></div>
+    <div class="phone"><iframe id="customer" title="Chat as a customer" src="./property/"></iframe></div>
+  </section>
+  <section class="staff" aria-label="Staff side">
+    <div class="label"><h2>Your staff</h2><ol id="steps"><li><button type="button" id="play"></button></li><li>It arrives here</li><li>Take over and answer</li></ol><a href="/desk/">Full screen</a></div>
+    <div class="screen"><iframe id="staff" title="Staff desk"></iframe></div>
+  </section>
+</main>
+<a class="demo-tag" href="/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hayy, find your Dubai neighbourhood (demo)</title>
+<meta name="description" content="Start from your commute and your rent, and see which parts of Dubai fit. A fictional rental agency demo by Verlyn Tech.">
+<meta name="theme-color" content="#e8eef0">
+<link rel="preload" href="/assets/familjen-CfZa4wxB.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/areas-DCipj0Ls.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="modulepreload" crossorigin href="/assets/chat-Cil6UWxW.js">
+  <link rel="stylesheet" crossorigin href="/assets/chat-D3emhkbM.css">
+  <link rel="stylesheet" crossorigin href="/assets/areas-Dq4bl4Bt.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-DvTstiRI.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="/areas/">Hayy<i></i></a>
+  <nav class="links" aria-label="Main"><a href="#list">Areas that fit</a><a href="#how">How we work</a><button type="button" data-chat>Ask us</button></nav>
+  <details class="menu"><summary>Menu</summary><nav><a href="#list">Areas that fit</a><a href="#how">How we work</a><a href="#main" data-chat>Ask us</a></nav></details>
+</header>
+<main id="main">
+  <div class="finder" data-page="home">
+    <div class="side">
+      <h1>Where could you live?</h1>
+      <form id="controls">
+        <label>I work or study at<select name="place"></select></label>
+        <label>Longest drive<select name="max"><option value="20">20 minutes</option><option value="30" selected>30 minutes</option><option value="40">40 minutes</option><option value="60">60 minutes</option></select></label>
+        <label>Home<select name="size"></select></label>
+        <label>Rent a year, up to<select name="budget"></select></label>
+      </form>
+      <p class="answer" aria-live="polite" id="answer"></p>
+    </div>
+    <div class="mapbox">
+      <svg id="map" role="group" aria-label="Sample map of Dubai. The ranked list below has the same areas."></svg>
+      <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">&minus;</button></div>
+      <p class="maptag">Simplified map. Sample drive times. Tap an area.</p>
+    </div>
+    <section data-page="list" id="list" aria-labelledby="listTitle">
+      <h2 id="listTitle">What matters to you?</h2>
+      <div id="weights" role="group" aria-label="Sort by what matters"></div>
+      <ol id="rank"></ol>
+      <p class="note">Rents and travel times are samples for this demo.</p>
+    </section>
+  </div>
+  <section data-page="how" id="how">
+    <h2>We start with your mornings, not a listing.</h2>
+    <div>
+      <p>Tell us where you need to be and what you can pay. We shortlist areas, then arrange two or three viewings on one afternoon.</p>
+      <p>Before you sign, we list every cost and say what is not so good about the building.</p>
+      <button type="button" class="solid" data-chat>Talk to Hayy</button>
+    </div>
+  </section>
+</main>
+<footer>
+  <p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The business, prices and availability are made up. <a href="/">See all demos</a></p>
+<nav class="legal-links" aria-label="Policies"><a href="/areas/privacy/">Privacy policy</a><a href="/areas/terms/">Terms</a><a href="/areas/cookies/">Cookies</a><a href="/areas/disclaimer/">Property disclaimer</a></nav>
+</footer>
+<div class="bar" id="cmpBar" hidden><span id="cmpText"></span><button type="button" id="cmpClear">Clear</button></div>
+<dialog id="sheet" aria-label="Area details"><button type="button" class="close" data-close>Close</button><div id="sheetBody"></div></dialog>
+<a class="demo-tag" href="/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>

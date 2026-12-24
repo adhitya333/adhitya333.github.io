@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fanjan Coffee Bar | Al Bateen, Abu Dhabi · Demo</title>
+<meta name="description" content="Fanjan is a fictional coffee bar in Abu Dhabi. Pour your own iced drink in 3D, pick a table and see the menu by time of day.">
+<meta name="theme-color" content="#15110f">
+<link rel="preload" href="/assets/bricolage-CSj8YlpE.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/cafe-MsLR3RjK.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/preload-helper-BlTxHScW.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="modulepreload" crossorigin href="/assets/chat-Cil6UWxW.js">
+  <link rel="stylesheet" crossorigin href="/assets/chat-D3emhkbM.css">
+  <link rel="stylesheet" crossorigin href="/assets/cafe-XhY6YU-Y.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-DvTstiRI.css">
+</head>
+<body>
+<a class="skip" href="#build">Skip to the iced drinks</a>
+<header class="top">
+  <a class="brand" href="#top">Fanjan<span>Demo</span></a>
+  <nav class="links" aria-label="Main"><a href="#build">Coffee bar</a><a href="#menu">Menu</a><a href="#food">Food</a><a href="#beans">Beans</a><a href="#visit">Visit</a><a class="btn small" href="#table">Book a table</a></nav>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Main, phone"><a href="#build">Build a drink</a><a href="#art">Latte art</a><a href="#menu">Drinks</a><a href="#food">Food</a><a href="#table">Book a table</a><a href="#beans">Beans</a><a href="#visit">Visit</a></nav></details>
+</header>
+<main id="top">
+  <section data-page="home" class="hero" aria-labelledby="title">
+    <img src="/img/cafe-hero.webp" fetchpriority="high" alt="Espresso pouring at the bar">
+    <div class="wrap">
+      <h1 id="title">Coffee by<br>the marina.</h1>
+      <p>Al Bateen, Abu Dhabi &nbsp; / &nbsp; Daily from 7 am</p>
+      <div class="hero-do"><a href="#build" class="btn">Build your drink</a><a class="plain" href="#menu">View menu</a></div>
+    </div>
+  </section>
+  <section data-page="drink" class="build wrap" id="build" aria-labelledby="h-build">
+      <div class="track">
+        <div id="glass" role="img" aria-label="Fanjan espresso machine and your layered drink"><img src="/assets/machine-vdO5-XIo.webp" alt="" width="608" height="608"></div>
+        <p class="hint">Drag to turn the machine</p>
+      </div>
+      <div class="panel">
+        <h2 id="h-build" class="iced">Build your drink</h2>
+        <p class="drink" id="drink" aria-live="polite"></p>
+        <p class="recipe" id="recipe"></p>
+        <div class="modes" role="group" aria-label="Temperature"><button aria-pressed="true">Iced</button><button aria-pressed="false">Hot</button></div>
+        <div class="presets" role="group" aria-label="Start from one of ours" id="presets"></div>
+        <div class="pours" role="group" aria-label="Add a pour" id="pours"></div>
+        <div class="tools">
+          <button type="button" id="undo">Undo</button>
+          <button type="button" id="empty">Empty</button>
+          <button type="button" id="stir">Stir</button>
+          <label class="switch"><input type="checkbox" id="ice" checked><span>Ice</span></label>
+        </div>
+        <div class="order"><p><strong id="price"></strong><span id="room"></span></p><button type="button" class="btn" id="order">Order this cup</button></div>
+      </div>
+  </section>
+
+  <section data-page="menu" class="menu-sec wrap" id="menu" aria-labelledby="h-menu">
+    <div class="menu-head">
+      <h2 id="h-menu">On the menu at <output id="hour" for="time">8 am</output></h2>
+      <div class="time"><label for="time">Slide through the day</label><input type="range" id="time" min="7" max="22" step="1" value="8"><div class="ticks" aria-hidden="true"><span>7 am</span><span>noon</span><span>5 pm</span><span>10 pm</span></div></div>
+    </div>
+    <ul class="drinks" id="drinks"></ul>
+    <p class="fine">All prices on this site are samples in UAE dirhams.</p>
+  </section>
+
+  <section data-page="drink" id="art" class="art wrap" aria-labelledby="h-hero">
+    <div class="art-text">
+      <h2 id="h-hero">Draw on your latte</h2>
+      <p>Hold to pour the milk. Drag to pull it into a pattern. Or pick a pattern and watch it take shape.</p>
+      <div class="arts" role="group" aria-label="Watch us pour one" id="arts"></div>
+      <div class="hero-do"><button class="btn" type="button" id="art-order">Order this cup</button><button class="plain" type="button" id="art-save">Save the picture</button><button class="plain" type="button" id="art-clear">Start again</button></div>
+      <p class="art-say" role="status" id="art-say"></p>
+    </div>
+    <div id="cup" role="img" aria-label="Draw a milk pattern here or choose a preset."></div>
+  </section>
+  <section data-page="home" class="bar" aria-labelledby="h-bar">
+    <figure class="bar-main"><img src="/img/m28989985-1200.webp" width="1200" height="857" loading="lazy" alt="A hand holding a small white cup under a bottomless portafilter as espresso runs"></figure>
+    <div class="bar-text" data-rise>
+      <h2 id="h-bar">Every glass starts with a hot shot</h2>
+      <p>We pull the espresso first and let it sit for a minute before it meets the ice. It keeps the drink cold and stops it going watery halfway down.</p>
+    </div>
+    <figure class="bar-second"><img src="/img/m187311853-1200.webp" width="1200" height="800" loading="lazy" alt="A barista pressing ground coffee into a portafilter with a tamper"><figcaption>Ground and pressed for each order.</figcaption></figure>
+  </section>
+
+  <section data-page="food" class="food" id="food" aria-labelledby="h-food">
+    <div class="wrap">
+      <h2 id="h-food">From the kitchen</h2>
+      <ul id="foods"></ul>
+      <p>Tell us about allergies before you order. The kitchen handles nuts, sesame, milk, egg and wheat.</p>
+    </div>
+  </section>
+
+  <section data-page="visit" class="table wrap" id="table" aria-labelledby="h-table">
+    <div class="table-form">
+      <h2 id="h-table">Pick the seat you want</h2>
+      <fieldset class="seg"><legend>When</legend><div id="days"></div></fieldset>
+      <label class="field">Time<select id="slot"></select></label>
+      <fieldset class="seg"><legend>People</legend><div id="people"></div></fieldset>
+      <p class="pick" id="pick" aria-live="polite">Tap a free table on the plan.</p>
+      <button class="btn" type="button" id="reserve" disabled>Ask for this table</button>
+    </div>
+    <div class="plan"><svg viewBox="0 0 640 520" role="group" aria-label="Floor plan, seen from above" id="plan"></svg>
+      <p class="key"><span class="k free"></span>Free <span class="k busy"></span>Taken or too small <span class="k mine"></span>Yours</p></div>
+  </section>
+
+  <section data-page="beans" class="beans" id="beans" aria-labelledby="h-beans">
+    <img src="/img/m147143898-1200.webp" width="1200" height="800" loading="lazy" alt="A steel sampling spoon of freshly roasted beans held out of a roaster">
+    <div class="beans-text">
+      <h2 id="h-beans">Take the house beans home</h2>
+      <p>Tell us how you brew and we grind the bag to match.</p>
+      <div class="brews" role="group" aria-label="How you brew" id="brews"></div>
+      <div class="grind"><svg viewBox="0 0 260 120" id="grit" aria-hidden="true"></svg><p id="grindText" aria-live="polite"></p></div>
+      <button class="btn" type="button" id="bag">Reserve a 250 g bag, AED 65</button>
+    </div>
+  </section>
+
+  <section data-page="visit" class="visit wrap" id="visit" aria-labelledby="h-visit">
+    <h2 id="h-visit"><span id="openNow">Open every day from 7 am</span></h2>
+    <dl>
+      <div><dt>Sunday to Thursday</dt><dd>7 am to 10 pm</dd></div>
+      <div><dt>Friday and Saturday</dt><dd>7 am to midnight</dd></div>
+      <div><dt>Where</dt><dd>Marina side, Al Bateen, Abu Dhabi. The door faces the water.</dd></div>
+      <div><dt>Parking</dt><dd>Street bays on both sides of the block. Outdoor tables are dog friendly.</dd></div>
+    </dl>
+    <button class="btn" type="button" data-chat>Ask the bar a question</button>
+  </section>
+</main>
+<footer>
+  <p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The business, prices and availability are made up. <a href="/">See all demos</a></p>
+  <p class="concept">Photographs from Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Double_ristretto_naked_portafilter.jpg">espresso</a> by Takeaway, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Barista_prepares_espresso_at_coffee_shop.jpg">tamping</a> by Shixart1985, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Closer_look_at_the_progress_of_the_coffee_beans_in_the_roasting_machine_as_they_change_color.jpg">roasting</a> by Jameswasswa, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized and cropped.</p>
+<nav class="legal-links" aria-label="Policies"><a href="/cafe/privacy/">Privacy policy</a><a href="/cafe/terms/">Terms</a><a href="/cafe/cookies/">Cookies</a><a href="/cafe/allergens/">Allergens</a></nav>
+</footer>
+<a class="demo-tag" href="/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>

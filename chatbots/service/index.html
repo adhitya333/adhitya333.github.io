@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Booking assistant for garages, AC, laundries and clinics | Verlyn demo</title>
+<meta name="description" content="A demo chat assistant that gives a price range, books a time and speaks English and Arabic.">
+<meta name="theme-color" content="#0b5fd0">
+<link rel="icon" href="/favicon.ico">
+<link rel="preload" href="/assets/onest-Dun_Rd-l.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/chatbots-service-DGxot_wl.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/brain-BSyR-FRo.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="modulepreload" crossorigin href="/assets/session-jI2P7Aty.js">
+  <link rel="stylesheet" crossorigin href="/assets/chatbots-service-NcG2b2Ti.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-DvTstiRI.css">
+</head>
+<body>
+<a class="skip" href="#text">Go to the message box</a>
+<div class="app" id="app">
+  <header class="rail">
+    <a class="home" href="/chatbots/">All three assistants</a>
+    <h1>One assistant.<br>Any service business.</h1>
+    <nav class="trades" id="trades" aria-label="Choose a business"></nav>
+    <p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The businesses, prices and times are made up. <a href="/">See all demos</a></p>
+  </header>
+  <main class="chat">
+    <div class="bar">
+      <a class="back" href="/chatbots/" aria-label="All three assistants"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 4.5L7 11l6.5 6.5"/></svg></a>
+      <span class="face" id="face" aria-hidden="true"></span>
+      <div class="who"><strong id="brand"></strong><span id="status"></span></div>
+      <button class="lang" id="lang" type="button"></button>
+    </div>
+    <div class="log" id="log" role="log" aria-live="polite" tabindex="-1"></div>
+    <form class="write" id="form">
+      <input id="file" type="file" accept="image/*" hidden>
+      <button class="plus" id="plus" type="button"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+      <label class="sr" for="text" id="textlabel">Your message</label>
+      <input id="text" type="text" autocomplete="off" maxlength="300" enterkeyhint="send" dir="auto">
+      <button class="go" id="go" type="submit"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h13M11.5 5.5L17 11l-5.500 5.5"/></svg></button>
+    </form>
+    <div class="strip"><button id="again" type="button"></button><button id="person" type="button"></button></div>
+  </main>
+  <aside class="paper" id="paper" aria-live="off"></aside>
+</div>
+<a class="demo-tag" href="/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>

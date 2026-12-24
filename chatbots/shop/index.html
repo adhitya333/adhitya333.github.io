@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Shop assistant | Verlyn demo</title>
+<meta name="description" content="A demo assistant that finds a product that fits, tracks an order and takes a new one.">
+<meta name="theme-color" content="#f6b7a2">
+<link rel="icon" href="/favicon.ico">
+<link rel="preload" href="/assets/bricolage-CSj8YlpE.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/chatbots-shop-BlI98-NH.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="modulepreload" crossorigin href="/assets/session-jI2P7Aty.js">
+  <link rel="modulepreload" crossorigin href="/assets/brain-BSyR-FRo.js">
+  <link rel="modulepreload" crossorigin href="/assets/assistant-CsiOIpXi.js">
+  <link rel="stylesheet" crossorigin href="/assets/chatbots-shop-iyXOxLPh.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-DvTstiRI.css">
+</head>
+<body>
+<a class="skip" href="#text">Go to the message box</a>
+<div id="app">
+  <header>
+    <a class="back" href="/chatbots/" aria-label="All three assistants"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 4.5L7 11l6.5 6.5"/></svg></a>
+    <h1>Dukkan</h1><span id="status">Replies at once</span>
+    <button id="restart" type="button">Start over</button><button id="staff" type="button">Talk to a person</button>
+  </header>
+  <main>
+    <div id="log" role="log" aria-live="polite" tabindex="-1"></div>
+    <form id="form"><label class="sr" for="text">Your message</label><input id="text" autocomplete="off" maxlength="300" enterkeyhint="send" placeholder="What are you looking for?"><button aria-label="Send"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 18V4M5 10l6-6 6 6"/></svg></button></form>
+  </main>
+  <details id="bag" hidden><summary><b>Basket</b><span id="bagline"></span></summary>
+    <ul id="bill"></ul><dl id="sum"></dl><button id="pay" type="button">Order now</button>
+    <p class="note">A demo shop. The products and prices are samples. <a href="/desk/" target="_blank">Open the staff desk</a></p>
+  </details>
+</div>
+<a class="demo-tag" href="/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>

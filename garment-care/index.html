@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kayy: garment care in Abu Dhabi for clothes that matter (demo)</title>
+<meta name="description" content="Demo site. Suits, silk, bishts, abayas and wedding dresses, cleaned and repaired by hand. Mark the problem and see the price.">
+<meta name="theme-color" content="#f4f1ea">
+<link rel="preload" href="/assets/newsreader-s-izfB6B.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/hanken-CaVRRdDk.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/garment-care-DuYkcED-.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="modulepreload" crossorigin href="/assets/chat-Cil6UWxW.js">
+  <link rel="stylesheet" crossorigin href="/assets/chat-D3emhkbM.css">
+  <link rel="stylesheet" crossorigin href="/assets/garment-care-CpuCp47O.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-DvTstiRI.css">
+</head>
+<body>
+<a class="skip" href="#mark">Skip to mark your garment</a>
+<header class="top">
+  <a class="brand" href="/garment-care/">Kayy</a>
+  <nav class="links" aria-label="Main"><a href="#mark">Mark the garment</a><a href="#finish">Your finish</a><a href="#labels">Care labels</a><a href="#repairs">Repairs</a></nav>
+  <a class="btn small" href="#book">Book a collection</a>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Phone"><a href="#mark">Mark the garment</a><a href="#finish">Your finish</a><a href="#labels">Care labels</a><a href="#repairs">Repairs</a><a href="#book">Book a collection</a></nav></details>
+</header>
+<main>
+  <section data-page="home" class="hero">
+    <div class="hero-text">
+      <h1>For the clothes you <em>cannot</em> replace.</h1>
+      <p>Suits, silk, bishts, embroidered abayas and wedding dresses, cared for by hand in Abu Dhabi. Collected from your door.</p>
+      <a class="btn" href="#mark">Mark your garment</a>
+    </div>
+    <picture class="hero-pic">
+      <source media="(min-width:821px)" srcset="/img/garment-care/button-l.webp">
+      <img src="/img/garment-care/button.webp" width="700" height="875" alt="A horn button and hand-worked buttonhole on blue tweed" fetchpriority="high">
+    </picture>
+  </section>
+
+  <section data-page="mark" class="mark" id="mark" aria-labelledby="h-mark">
+    <h2 id="h-mark">Show us where.</h2>
+    <p class="lead">Choose the garment, then tap the drawing where the problem is.</p>
+    <div class="garments" id="garments" role="group" aria-label="Garment"></div>
+    <div class="bench">
+      <div class="paper">
+        <div class="board">
+          <svg id="sketch" viewBox="0 0 400 520" role="img" aria-label="Sketch of the garment"></svg>
+          <div id="pins"></div>
+        </div>
+        <p class="hint" id="hint" aria-live="polite"></p>
+        <p class="or">Or choose the place</p>
+        <div class="zones" id="zones"></div>
+      </div>
+      <aside class="ticket" aria-labelledby="h-ticket">
+        <h3 id="h-ticket">Care ticket</h3>
+        <p class="tg" id="tg"></p>
+        <ol id="lines"></ol>
+        <dl><div><dt>Estimate</dt><dd id="total"></dd></div><div><dt>Ready in</dt><dd id="days"></dd></div></dl>
+        <p class="small-print">Sample prices. We confirm after seeing the piece, before any work.</p>
+        <a class="btn wide" href="#book">Book a collection</a>
+      </aside>
+    </div>
+  </section>
+
+  <dialog id="sheet" aria-labelledby="h-sheet">
+    <h3 id="h-sheet"></h3>
+    <div id="choices"></div>
+    <button type="button" class="textbtn" id="cancel">Cancel</button>
+  </dialog>
+
+  <figure data-page="home" class="band">
+    <img src="/img/garment-care/press.webp" width="1000" height="800" loading="lazy" alt="A steam iron pressing olive wool">
+    <figcaption>Pressed by hand, through a cloth, so wool never turns shiny.</figcaption>
+  </figure>
+
+  <section data-page="finish" class="finish" id="finish" aria-labelledby="h-finish">
+    <div>
+      <h2 id="h-finish">How do you want it back?</h2>
+      <p class="lead">Say it once. We keep it on your card for every visit.</p>
+      <div id="options"></div>
+      <p class="pref" id="pref" aria-live="polite"></p>
+    </div>
+    <svg id="finished" viewBox="0 0 400 520" role="img" aria-labelledby="pref"></svg>
+  </section>
+
+  <section data-page="labels" class="labels" id="labels" aria-labelledby="h-labels">
+    <h2 id="h-labels">What is your label saying?</h2>
+    <p class="lead">Tap the symbol you see inside the garment.</p>
+    <div class="reader">
+      <div class="symbols" id="symbols"></div>
+      <div class="meaning" aria-live="polite"><svg id="big" viewBox="0 0 64 64" aria-hidden="true"></svg><h3 id="m-name">Choose a symbol</h3><p id="m-text">We follow the label. When it is missing, we choose the gentlest way and tell you.</p></div>
+    </div>
+  </section>
+
+  <section data-page="repairs" class="repairs" id="repairs" aria-labelledby="h-repairs">
+    <div>
+      <h2 id="h-repairs">Repairs and alterations</h2>
+      <ul>
+        <li><span>Sew on a button</span><b>AED 5</b></li>
+        <li><span>Shorten trousers</span><b>AED 35</b></li>
+        <li><span>Shorten jacket sleeves</span><b>AED 90</b></li>
+        <li><span>Take in the waist</span><b>AED 55</b></li>
+        <li><span>Replace a zip</span><b>from AED 45</b></li>
+        <li><span>Re-line a jacket</span><b>from AED 260</b></li>
+        <li><span>Invisible mend</span><b>from AED 60</b></li>
+        <li><span>Hand embroidery repair</span><b>from AED 60</b></li>
+      </ul>
+      <p class="small-print">Sample prices. Fittings can be done at your door.</p>
+    </div>
+    <div class="shots">
+      <img src="/img/garment-care/cuff.webp" width="800" height="1000" loading="lazy" alt="Four-hole buttons on a navy suit sleeve">
+      <img src="/img/garment-care/silk.webp" width="900" height="700" loading="lazy" alt="Ivory silk in soft folds">
+    </div>
+  </section>
+
+  <section data-page="book" class="book" id="book" aria-labelledby="h-book">
+    <h2 id="h-book">We come to you.</h2>
+    <p id="booktext" class="lead"></p>
+    <button type="button" class="btn light" id="go">Book a collection</button>
+    <p class="small-print">Your ticket goes into the chat. Each piece travels on its own hanger in a cloth cover.</p>
+  </section>
+</main>
+<footer>
+  <p class="brand">Kayy</p>
+  <p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The business, prices and availability are made up. <a href="/">See all demos</a></p>
+<nav class="legal-links" aria-label="Policies"><a href="/garment-care/privacy/">Privacy policy</a><a href="/garment-care/terms/">Terms</a><a href="/garment-care/cookies/">Cookies</a><a href="/garment-care/garment-care/">Garment care and claims</a></nav>
+</footer>
+<a class="demo-tag" href="/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>

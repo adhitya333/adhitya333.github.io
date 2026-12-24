@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Barr, homes in Dubai (demo)</title>
+<meta name="description" content="Say the home you want in one sentence and see it. A fictional property agency demo by Verlyn Tech.">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="/assets/onest-Dun_Rd-l.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/homes-Fk_gFeMK.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="modulepreload" crossorigin href="/assets/chat-Cil6UWxW.js">
+  <link rel="stylesheet" crossorigin href="/assets/chat-D3emhkbM.css">
+  <link rel="stylesheet" crossorigin href="/assets/homes-0yBpqwT5.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-DvTstiRI.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="/homes/">Barr</a>
+  <nav class="links" aria-label="Main"><a href="#results">Homes</a><a href="#sell">List your home</a><button type="button" data-chat>Ask us</button></nav>
+  <button type="button" class="saved-btn" id="savedBtn">Saved <b id="savedN">0</b></button>
+  <details class="menu"><summary>Menu</summary><nav><a href="#results">Homes</a><a href="#sell">List your home</a><a href="#main" data-chat>Ask us</a></nav></details>
+</header>
+<main id="main">
+  <section data-page="home" class="hero" aria-label="Search">
+    <h1 id="sentence">I want to buy a villa with 3 or more bedrooms in any area under AED 6m.</h1>
+    <div class="tally"><p><b id="count">0</b> <span id="countWord">homes fit</span></p><button type="button" id="share">Copy this search</button></div>
+  </section>
+  <section data-page="home" id="results" aria-label="Matching homes">
+    <p id="nothing" hidden></p>
+    <ul id="grid"></ul>
+    <p class="note">Sample homes, prices and photos for this demo.</p>
+  </section>
+  <section data-page="sell" id="sell">
+    <div>
+      <h2>What could your home sell for?</h2>
+      <p>Three answers give you a rough range. An agent confirms it after seeing the home.</p>
+    </div>
+    <form id="sellForm">
+      <label>Area<select name="area"></select></label>
+      <label>Type<select name="type"><option value="apartment">Apartment</option><option value="townhouse">Townhouse</option><option value="villa">Villa</option></select></label>
+      <label>Size in square feet<input name="sqft" inputmode="numeric" value="1400" maxlength="5"></label>
+      <p class="range" aria-live="polite"><span>Sample estimate, not a valuation</span><b id="range"></b></p>
+      <button class="solid" type="submit">Ask an agent to value it</button>
+    </form>
+  </section>
+</main>
+<footer>
+  <p class="big">Barr</p>
+  <p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The business, prices and availability are made up. <a href="/">See all demos</a></p>
+<nav class="legal-links" aria-label="Policies"><a href="/homes/privacy/">Privacy policy</a><a href="/homes/terms/">Terms</a><a href="/homes/cookies/">Cookies</a><a href="/homes/disclaimer/">Property disclaimer</a></nav>
+</footer>
+<dialog id="picker" aria-labelledby="pickTitle"><div class="pick"><h2 id="pickTitle"></h2><ul id="pickList"></ul></div></dialog>
+<dialog id="sheet" aria-label="Home details"><button type="button" class="close" data-close>Close</button><div id="sheetBody"></div></dialog>
+<dialog id="compare" aria-label="Saved homes side by side"><button type="button" class="close" data-close>Close</button><div id="compareBody"></div></dialog>
+<a class="demo-tag" href="/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>

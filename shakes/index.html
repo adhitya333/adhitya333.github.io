@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rajja, milkshakes in Jumeirah. Pick a flavour or make your own</title>
+<meta name="description" content="Six thick milkshakes and one you make yourself, in 3D. A fictional demo.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffb3bd">
+<link rel="preload" href="/assets/anybody-CHqbGEEr.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/shakes-D_h7oQkJ.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/preload-helper-BlTxHScW.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="modulepreload" crossorigin href="/assets/chat-Cil6UWxW.js">
+  <link rel="stylesheet" crossorigin href="/assets/chat-D3emhkbM.css">
+  <link rel="stylesheet" crossorigin href="/assets/shakes-C_ReEVgS.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-DvTstiRI.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wash" id="wash" aria-hidden="true"></div>
+<header class="top">
+  <a class="brand" href="/shakes/">Rajja</a>
+  <nav class="links" aria-label="Main"><a href="#menu">Menu</a><a href="#make">Make your own</a><a href="#visit">Find us</a></nav>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Main"><a href="#menu">Menu</a><a href="#make">Make your own</a><a href="#visit">Find us</a></nav></details>
+</header>
+<main id="main">
+  <div class="track" data-page="home make"><div class="stage" id="glass"><img id="still" src="/img/shakes/strawberry.webp" width="620" height="1000" alt=""></div></div>
+
+  <section data-page="home" class="hero" aria-labelledby="name">
+    <h1 id="name"><span class="sr" id="full"></span><span class="half" aria-hidden="true"></span><span class="half" aria-hidden="true"></span></h1>
+    <div class="say">
+      <p id="line"></p>
+      <p class="price"><small>AED</small> <span id="cost"></span></p>
+      <div class="acts"><button class="go" type="button" id="order">Order</button><a class="go quiet" href="#make">Change it</a></div>
+    </div>
+    <fieldset class="picker" id="picker"><legend class="sr">Flavour</legend></fieldset>
+  </section>
+
+  <section data-page="home" class="story" id="story" aria-label="How we make it">
+    <article><div><h2>First, the sauce</h2><p id="s-sauce"></p></div></article>
+    <article><div><h2>Then the shake</h2><p id="s-shake"></p></div></article>
+    <article><div><h2>Cream, piped by hand</h2><p>Real cream, whipped in the shop. If you don't want it, we leave it off.</p></div></article>
+    <article><div><h2>Toppings go on last</h2><p id="s-tops"></p><div class="acts"><button class="go" type="button" id="order2">Order</button><a class="go quiet" href="#make">Make your own</a></div></div></article>
+  </section>
+
+  <section data-page="home" class="photos" aria-labelledby="h-photos">
+    <h2 id="h-photos">Drink it here, or take it to the beach</h2>
+    <p>We are on Jumeirah Beach Road, open until midnight and later at weekends. <a href="#visit">See where we are</a></p>
+    <img src="/img/shakes/vanilla-photo.webp" width="900" height="1125" loading="lazy" alt="A vanilla shake with sprinkles and a green striped straw">
+    <img src="/img/shakes/strawberry-photo.webp" width="900" height="1125" loading="lazy" alt="A strawberry shake with fresh strawberries on the glass">
+    <img src="/img/shakes/shop.webp" width="1200" height="900" loading="lazy" alt="Red stools along a sunny white counter">
+  </section>
+
+  <section data-page="menu" id="menu" class="wrap" aria-labelledby="h-menu">
+    <h1 id="h-menu">Six shakes</h1>
+    <ul class="shakes" id="shakes"></ul>
+  </section>
+  <section data-page="menu" class="wrap extras" aria-labelledby="h-extras">
+    <div><h2 id="h-extras">Sizes</h2><dl id="sizes"></dl><p>Any shake can be made with oat milk. Ask in the chat.</p></div>
+    <div><h2>Add on top</h2><ul id="extras"></ul></div>
+  </section>
+
+  <section data-page="make" id="make" class="make" aria-labelledby="h-make">
+    <form id="form">
+      <h1 id="h-make">Make your own</h1>
+      <fieldset><legend>Flavour</legend><div class="opts six" id="o-flavour"></div></fieldset>
+      <fieldset><legend>Sauce</legend><div class="opts four" id="o-sauce"></div></fieldset>
+      <fieldset><legend>On top <small id="count"></small></legend><div class="opts nine" id="o-tops"></div></fieldset>
+      <div class="pair">
+        <fieldset><legend>Size</legend><div class="opts two" id="o-size"></div></fieldset>
+        <label class="cream"><input type="checkbox" id="cream" checked><span>Whipped cream</span></label>
+      </div>
+      <div class="sum"><p id="words" aria-live="polite"></p><p class="price"><small>AED</small> <span id="total"></span></p><button class="go" type="submit">Order in chat</button></div>
+    </form>
+  </section>
+
+  <section data-page="visit" id="visit" class="wrap visit" aria-labelledby="h-visit">
+    <img src="/img/shakes/shop.webp" width="1200" height="900" loading="lazy" alt="Red stools along a sunny white counter">
+    <div>
+      <h1 id="h-visit">Find us in Jumeirah</h1>
+      <p>Jumeirah Beach Road, Jumeirah 1, Dubai. Free parking behind the shop.</p>
+      <dl><div><dt>Sunday to Thursday</dt><dd>12:00 to 00:00</dd></div><div><dt>Friday and Saturday</dt><dd>12:00 to 02:00</dd></div></dl>
+      <h2>Shakes for a party</h2>
+      <p>From 20 glasses we bring the blender to you. Tell us the day and how many people.</p>
+      <button class="go" type="button" id="party">Ask about a party</button>
+    </div>
+  </section>
+</main>
+<footer>
+  <p class="brand">Rajja</p>
+  <p>Jumeirah Beach Road, Dubai. Open every day from 12:00. Shakes contain milk. Some contain nuts, wheat or sesame.</p>
+  <p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The shop, prices and hours are made up. Photos from <a href="https://unsplash.com/license">Unsplash</a>. <a href="/">See all demos</a></p>
+<nav class="legal-links" aria-label="Policies"><a href="/shakes/privacy/">Privacy policy</a><a href="/shakes/terms/">Terms</a><a href="/shakes/cookies/">Cookies</a><a href="/shakes/allergens/">Allergens</a></nav>
+</footer>
+<a class="demo-tag" href="/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>

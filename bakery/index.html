@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Furn, bakery café in Khalifa City, Abu Dhabi</title>
+<meta name="description" content="Design your own cake, see the price and pickup day, or fill a box of pastries. Fictional concept by Verlyn Tech.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23c2185b'/%3E%3Cpath d='M8 23V15a8 8 0 0 1 16 0v8z' fill='%23fdf3ee'/%3E%3C/svg%3E">
+<link rel="preload" href="/assets/gabarito-ZpvQqcqY.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/bakery-NGVqLC8_.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="modulepreload" crossorigin href="/assets/chat-Cil6UWxW.js">
+  <link rel="stylesheet" crossorigin href="/assets/chat-D3emhkbM.css">
+  <link rel="stylesheet" crossorigin href="/assets/bakery-Fmm-gKsP.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-DvTstiRI.css">
+</head>
+<body>
+<a class="skip" href="#cake">Skip to the cake maker</a>
+<header class="top">
+  <a class="logo" href="/bakery/" aria-label="Furn, home">furn</a>
+  <nav class="links" aria-label="Main"><a href="#oven">Menu</a><a href="#cake">Make a cake</a><a href="#box">Fill a box</a><a href="#visit">Visit</a></nav>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Main"><a href="#oven">Menu</a><a href="#cake">Make a cake</a><a href="#box">Fill a box</a><a href="#visit">Visit</a></nav></details>
+</header>
+<main>
+<section data-page="home" class="hero">
+  <div class="hero-copy"><h1>Cake first.<br>Then talk.</h1><p>A bakery café in Khalifa City, Abu Dhabi. Cakes to order, pastries and coffee all day.</p>
+    <p class="acts"><a class="btn" href="#cake">Make your cake</a><a class="btn lime" href="#box">Fill a box</a></p></div>
+  <div class="arch"><img src="/img/bakery/hero.webp" width="800" height="960" fetchpriority="high" alt="A tall pink cake with white chocolate and strawberries"></div>
+</section>
+
+<section data-page="home" class="peek" aria-label="From the counter"><a href="#oven"><img src="/img/bakery/croissant.webp" width="320" height="320" loading="lazy" alt=""><b>Still warm</b><span>See what is out of the oven</span></a><a href="#box"><img src="/img/bakery/cardamom.webp" width="320" height="320" loading="lazy" alt=""><b>Fill a box</b><span>Six or twelve, you choose</span></a><a href="#visit"><img src="/img/bakery/peony.webp" width="320" height="320" loading="lazy" alt=""><b>Come by</b><span>Tuesday to Sunday, 7 am to 9 pm</span></a></section>
+
+<section data-page="cake" class="maker" id="cake">
+  <h2>Make your cake</h2>
+  <div class="stage-wrap">
+    <div class="cakestage"><svg id="art" viewBox="30 105 390 350" role="img"></svg>
+      <p class="tag" aria-live="polite"><b id="price"></b><span id="when"></span></p></div>
+  </div>
+  <form class="options" id="form">
+    <label class="range" for="guests"><span>How many guests?</span><output id="guestsOut"></output></label>
+    <input type="range" id="guests" name="guests" min="6" max="80" step="2" value="24">
+    <fieldset><legend>Tiers</legend><div class="chips" id="tiers"></div></fieldset>
+    <fieldset><legend>Icing colour</legend><div class="chips swatches" id="icing"></div></fieldset>
+    <fieldset><legend>On top</legend><div class="chips" id="topping"></div></fieldset>
+    <fieldset><legend>Sponge</legend><div class="chips" id="sponge"></div></fieldset>
+    <fieldset><legend>Filling</legend><div class="chips" id="filling"></div></fieldset>
+    <label class="msg" for="message">Message on the cake, in English or Arabic</label>
+    <input id="message" name="message" maxlength="22" autocomplete="off" dir="auto" value="Happy day, Noor">
+    <button class="btn big" type="submit">Order this cake</button>
+  </form>
+</section>
+
+<section data-page="menu" class="oven" id="oven">
+  <div class="oven-pic"><img src="/img/bakery/tray.webp" width="900" height="700" loading="lazy" alt="Croissants fresh from the oven on a tray"></div>
+  <div class="oven-list"><h2>Out of the oven today</h2><p class="lead" id="ovenNow"></p><ol id="times"></ol></div>
+  <div class="drinks"><h2>With your pastry</h2><ul>
+    <li><span>Flat white</span><b>22</b></li><li><span>Karak</span><b>12</b></li><li><span>Iced rose latte</span><b>28</b></li><li><span>Spanish latte</span><b>26</b></li>
+    <li><span>Mint lemonade</span><b>20</b></li><li><span>Fresh orange juice</span><b>24</b></li><li><span>Hot chocolate</span><b>25</b></li><li><span>Pot of tea</span><b>18</b></li></ul>
+    <p>Sample prices in AED. Oat milk is 5 more.</p></div>
+</section>
+
+<section data-page="box" class="boxsec" id="box">
+  <h2>Fill a box</h2>
+  <p class="lead">Tap the pastries you want. Tap one in the box to take it out.</p>
+  <div class="chips" id="boxsize"></div>
+  <div class="boxgrid">
+    <ul class="pastries" id="pastries"></ul>
+    <div class="boxside">
+      <div class="box"><ol id="slots"></ol></div>
+      <p class="boxsum" aria-live="polite"><b id="boxPrice"></b><span id="boxHint"></span></p>
+      <button class="btn big" type="button" id="reserve">Reserve this box</button>
+    </div>
+  </div>
+</section>
+
+<section data-page="visit" class="visit" id="visit">
+  <img src="/img/bakery/peony.webp" width="700" height="700" loading="lazy" alt="A cake topped with meringues, blueberries and a macaron">
+  <div><h2>Come and smell it</h2>
+    <dl><div><dt>Tuesday to Sunday</dt><dd>7 am to 9 pm</dd></div><div><dt>Monday</dt><dd>Closed</dd></div><div><dt>Where</dt><dd>Khalifa City, Abu Dhabi</dd></div><div><dt>Delivery</dt><dd>Abu Dhabi, AED 35</dd></div></dl>
+    <button class="btn lime" type="button" data-chat>Ask us anything</button></div>
+</section>
+</main>
+<footer>
+  <p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The business, prices and availability are made up. <a href="/">See all demos</a></p>
+<nav class="legal-links" aria-label="Policies"><a href="/bakery/privacy/">Privacy policy</a><a href="/bakery/terms/">Terms</a><a href="/bakery/cookies/">Cookies</a><a href="/bakery/allergens/">Allergens</a></nav>
+</footer>
+<a class="demo-tag" href="/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>

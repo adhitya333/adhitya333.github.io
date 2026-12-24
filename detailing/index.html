@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lamaa, paint protection and detailing in Al Quoz</title>
+<meta name="description" content="Wipe the panel, see the difference, and get your package and price for detailing or paint film in Dubai. A fictional demo.">
+<meta name="theme-color" content="#e9ecef">
+<link rel="preload" href="/assets/hanken-CaVRRdDk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/img/detailing/hood-phone.webp" as="image" media="(max-width:700px)">
+<link rel="preload" href="/img/detailing/hood.webp" as="image" media="(min-width:701px)">
+  <script type="module" crossorigin src="/assets/detailing-C-Q7W2kQ.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="modulepreload" crossorigin href="/assets/chat-Cil6UWxW.js">
+  <link rel="stylesheet" crossorigin href="/assets/chat-D3emhkbM.css">
+  <link rel="stylesheet" crossorigin href="/assets/detailing-atCcB71m.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-DvTstiRI.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="/detailing/">Lamaa</a>
+  <nav class="links" aria-label="Main"><a href="#package">Your package</a><a href="#film">Paint film</a><a href="#summer">Summer care</a><a class="pill" href="#book">Book a day</a></nav>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Main"><a href="#package">Your package</a><a href="#film">Paint film</a><a href="#summer">Summer care</a><a href="#book">Book a day</a></nav></details>
+</header>
+<main id="main">
+  <section data-page="home" class="hero" aria-labelledby="h1">
+    <div class="intro">
+      <h1 id="h1">Wipe it <b>back to new.</b></h1>
+      <p>Drag your finger across the paint. Paint care and protection in Al Quoz, Dubai.</p>
+    </div>
+    <div class="stage-wrap" id="wipe">
+      <picture><source media="(max-width:700px)" srcset="/img/detailing/hood-phone.webp"><img id="photo" src="/img/detailing/hood.webp" alt="The bonnet of a white car, polished, reflecting the studio lights" fetchpriority="high"></picture>
+      <canvas id="dirt" aria-hidden="true"></canvas>
+    </div>
+    <div class="bar">
+      <button type="button" class="pill line" id="auto">Clean it for me</button>
+      <p id="pct" aria-live="polite">Dusty and swirled</p>
+      <a class="pill" href="#package">Price my car</a>
+    </div>
+  </section>
+
+  <section data-page="package" id="package" aria-labelledby="h-pack">
+    <h2 id="h-pack">Two questions, <b>one price.</b></h2>
+    <div class="pack">
+      <div>
+        <fieldset><legend>Your car</legend><div class="cars" id="sizes"></div></fieldset>
+        <fieldset><legend>What bothers you? Pick any.</legend><div class="worries" id="worries"></div></fieldset>
+      </div>
+      <div class="result" aria-live="polite">
+        <h3 id="p-name"></h3>
+        <p class="money" id="p-price"></p>
+        <p id="p-time"></p>
+        <ul id="p-steps"></ul>
+        <p class="lasts" id="p-lasts"></p>
+        <button type="button" class="pill" data-choose="pack">Choose this package</button>
+      </div>
+    </div>
+  </section>
+
+  <section data-page="home" class="beads" aria-labelledby="h-beads">
+    <picture><source media="(max-width:700px)" srcset="/img/detailing/beads-phone.webp"><img src="/img/detailing/beads.webp" width="1200" height="825" loading="lazy" alt="Water standing in round beads on a silver car door"></picture>
+    <h2 id="h-beads">Water sits on top. <b>So does the dirt.</b></h2>
+  </section>
+
+  <section data-page="film" id="film" aria-labelledby="h-film">
+    <div class="film-head">
+      <h2 id="h-film">Clear film, <b>only where you want it.</b></h2>
+      <p>Tap the parts of the car. The film takes the stone chips so your paint does not. It lasts about 7 years.</p>
+      <div class="presets"><button type="button" class="pill line" data-set="front">Front end</button><button type="button" class="pill line" data-set="all">Whole car, 15% off</button><button type="button" class="pill line" data-set="none">Clear</button></div>
+    </div>
+    <div class="map"><svg id="car" viewBox="0 0 300 620" role="group" aria-label="Car seen from above. Press a part to cover it."></svg></div>
+    <div class="quote">
+      <p id="f-list" aria-live="polite"></p>
+      <p class="money" id="f-price"></p>
+      <button type="button" class="pill" data-choose="film">Choose this film</button>
+    </div>
+  </section>
+
+  <section data-page="summer" id="summer" aria-labelledby="h-summer">
+    <h2 id="h-summer">Get through <b>a UAE summer.</b></h2>
+    <div class="months" role="tablist" aria-label="Month" id="months"></div>
+    <div class="month" id="month" role="tabpanel" tabindex="0"></div>
+  </section>
+
+  <section data-page="book" id="book" aria-labelledby="h-book">
+    <h2 id="h-book">Pick a <b>drop off day.</b></h2>
+    <form id="form">
+      <fieldset><legend class="sr">Drop off day</legend><div class="days" id="days"></div></fieldset>
+      <p class="sum" id="sum" aria-live="polite"></p>
+      <button class="pill big" type="submit">Finish booking in chat</button>
+    </form>
+  </section>
+</main>
+<footer>
+  <p>Lamaa, Al Quoz Industrial Area 4, Dubai. Every day 8:00 to 19:00. Drop off before 10:00.</p>
+  <p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The business, prices and availability are made up. <a href="/">See all demos</a></p>
+<nav class="legal-links" aria-label="Policies"><a href="/detailing/privacy/">Privacy policy</a><a href="/detailing/terms/">Terms</a><a href="/detailing/cookies/">Cookies</a><a href="/detailing/warranty/">Repair warranty</a></nav>
+</footer>
+<a class="demo-tag" href="/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>

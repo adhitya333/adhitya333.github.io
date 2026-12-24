@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Naql, home and office moving in Dubai (demo)</title>
+<meta name="description" content="Fill the truck with your things and see the price, team and hours. A demo site.">
+<meta name="theme-color" content="#fff3cf">
+<link rel="preload" href="/assets/bricolage-CSj8YlpE.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/movers-BxXFvDNV.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="modulepreload" crossorigin href="/assets/chat-Cil6UWxW.js">
+  <link rel="stylesheet" crossorigin href="/assets/chat-D3emhkbM.css">
+  <link rel="stylesheet" crossorigin href="/assets/movers-shTic_-h.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-DvTstiRI.css">
+</head>
+<body>
+<a class="skip" href="#fill">Skip to the truck</a>
+<header class="bar">
+  <a class="brand" href="/movers/">Naql</a>
+  <nav class="links" aria-label="Main"><a href="#fill">Fill the truck</a><a href="#plan">Price my day</a><a href="#week">Moving week</a></nav>
+  <details class="menu"><summary>Menu</summary><nav><a href="#fill">Fill the truck</a><a href="#plan">Price my day</a><a href="#week">Moving week</a></nav></details>
+</header>
+<main>
+  <section data-page="home" id="fill" class="fill">
+    <h1>Fill the truck.</h1>
+    <p class="lead">Moving a home or office in Dubai? Tap what you have and see the price.</p>
+    <div class="chips quick" role="group" aria-label="Quick start"></div>
+    <div class="yard">
+      <div class="scene">
+        <svg class="truck" viewBox="0 0 660 300" role="img" aria-label="Your truck"></svg>
+        <div class="readout" aria-live="polite"><div><strong id="price">Empty truck</strong><span id="detail">Tap something below to load it</span></div><a class="btn" href="#plan">Price my day</a></div>
+      </div>
+      <div class="tabs" role="group" aria-label="Rooms"></div>
+      <div class="things"></div>
+      <button type="button" class="link" id="empty">Empty the truck</button>
+    </div>
+  </section>
+
+  <section data-page="plan" id="plan" class="plan" aria-labelledby="plan-h">
+    <form id="book" novalidate>
+      <h2 id="plan-h">Where and when?</h2>
+      <div class="ends">
+        <fieldset data-end="from"><legend>Moving from</legend></fieldset>
+        <fieldset data-end="to"><legend>Moving to</legend></fieldset>
+      </div>
+      <fieldset><legend>Who packs?</legend><div class="chips packing"><label><input type="radio" name="packing" value="none" checked><span>I pack</span></label><label><input type="radio" name="packing" value="fragile"><span>Pack the breakables</span></label><label><input type="radio" name="packing" value="all"><span>Pack everything</span></label></div></fieldset>
+      <fieldset><legend>Pick your day</legend><p class="hint">Friday to Sunday and month ends cost more. Prices are samples in AED.</p><div class="week" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div><div class="cal"></div></fieldset>
+      <div class="fields">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+971 50 000 0100" required></label>
+      </div>
+      <p class="sum" id="sum"></p>
+      <p class="err" role="alert"></p>
+      <button class="btn big" type="submit">Send my list</button>
+      <button class="link" type="button" id="talk">Ask a question first</button>
+    </form>
+    <div class="ok" id="ok" tabindex="-1" hidden>
+      <h2>List sent!</h2>
+      <p id="ok-text"></p>
+      <p>This is a demo, so no truck will come. <a href="/desk/" target="_blank">See what the staff receive</a></p>
+      <button class="btn" type="button" id="back">Change my list</button>
+    </div>
+  </section>
+
+  <section data-page="week" id="week" class="weeklist" aria-labelledby="week-h">
+    <img src="/img/movers/boxes.webp" width="1000" height="750" loading="lazy" alt="Taped boxes and house plants ready for a move">
+    <div>
+      <h2 id="week-h">Your moving week</h2>
+      <p class="lead">Tick things off. They stay saved on this device. <span id="ticked"></span></p>
+      <div class="checks"></div>
+      <p class="hint">A general guide, not legal advice. Rules differ between buildings and change, so check with yours.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <p class="brand">Naql</p>
+  <p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The business, prices and availability are made up. <a href="/">See all demos</a></p>
+<nav class="legal-links" aria-label="Policies"><a href="/movers/privacy/">Privacy policy</a><a href="/movers/terms/">Terms</a><a href="/movers/cookies/">Cookies</a><a href="/movers/damage-cover/">Damage and claims</a></nav>
+</footer>
+<a class="demo-tag" href="/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>

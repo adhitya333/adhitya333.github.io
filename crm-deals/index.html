@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Home | Safqa CRM demo</title>
+<meta name="description" content="A working CRM demo for homes, cars, interiors and law firms. See the money expected, who to call and what is at risk, and change the stages to fit your business.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230b6e4f'/%3E%3Cpath d='M7 18h4v7H7zM14 12h4v13h-4zM21 7h4v18h-4z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="/assets/archivo-DY7AcnAa.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/crm-deals-CGpeVW8P.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="stylesheet" crossorigin href="/assets/crm-deals-CRF5rj_H.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-DvTstiRI.css">
+</head>
+<body data-view="overview">
+<a class="skip" href="#main">Skip to content</a>
+<div class="rail" id="rail">
+  <a class="brand" href="#/overview">Safqa</a>
+  <nav aria-label="Main">
+    <a href="#/overview" data-nav="overview" data-icon="overview"><span>Home</span></a>
+    <a href="#/pipeline" data-nav="pipeline" data-icon="pipeline"><span>Deals</span></a>
+    <a href="#/reports" data-nav="reports" data-icon="reports"><span>Reports</span></a>
+    <a href="#/fit" data-nav="fit" data-icon="fit"><span>Settings</span></a>
+  </nav>
+</div>
+<header class="bar" id="bar">
+  <a class="brand" href="#/overview">Safqa</a>
+  <button class="find" type="button" data-act="find" data-icon="search"><span>Search</span></button>
+  <label class="shown"><span>Demo for</span><select id="words" aria-label="Show the demo for"></select></label>
+  <button class="btn add-deal" type="button" data-act="find" data-icon="plus"><span>New deal</span></button>
+</header>
+<main id="main" tabindex="-1">
+  <section id="overview" aria-label="Overview"></section>
+  <section id="pipeline" aria-label="Deals" hidden>
+    <header class="head"><h1>Deals</h1><p><b>AED <span id="likely"></span> likely</b> <span id="open"></span></p><p class="hint-line">Drag a card to move it</p></header>
+    <p class="sr" id="keys">Arrow keys walk the board. Alt with left or right moves the deal. M opens the move menu.</p>
+    <div class="tabs" id="tabs" role="group" aria-label="Stages"></div>
+    <div class="board" id="board"></div>
+  </section>
+  <section id="reports" aria-label="Reports" hidden></section>
+  <section id="fit" aria-label="Settings" hidden></section>
+</main>
+<aside class="panel" id="panel" aria-label="Deal" hidden></aside>
+<div class="toast" id="toast" role="status" hidden></div>
+<div class="tip" id="tip" hidden></div>
+<div class="sr" id="live" aria-live="polite"></div>
+<noscript><p style="padding:24px">This demo needs JavaScript. <a href="/">See all demos</a></p></noscript>
+<a class="demo-tag" href="/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>

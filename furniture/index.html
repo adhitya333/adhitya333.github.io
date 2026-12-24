@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sakan, furniture showroom in Dubai</title>
+<meta name="description" content="Sofas, armchairs and tables from Sakan in Al Quoz, Dubai. Check if a sofa fits your room before you buy it. Fictional concept by Verlyn Tech.">
+<meta name="theme-color" content="#eee2de">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f3f1ec'/%3E%3Cpath d='M6 24V13h4v5h12v-5h4v11z' fill='%23d8230f'/%3E%3C/svg%3E">
+<link rel="preload" href="/assets/bodoni-X2BzlAjV.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/hanken-CaVRRdDk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="/img/furniture/mirfa-s.webp" media="(max-width:820px)" fetchpriority="high">
+<link rel="preload" as="image" href="/img/furniture/mirfa.webp" media="(min-width:821px)" fetchpriority="high">
+  <script type="module" crossorigin src="/assets/furniture-Ck-TR7z-.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="modulepreload" crossorigin href="/assets/chat-Cil6UWxW.js">
+  <link rel="stylesheet" crossorigin href="/assets/chat-D3emhkbM.css">
+  <link rel="stylesheet" crossorigin href="/assets/furniture-CEOwgaGO.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-DvTstiRI.css">
+</head>
+<body>
+<a class="skip" href="#fit">Skip to the room check</a>
+<header class="top">
+  <a class="logo" href="/furniture/" aria-label="Sakan, home">Sakan</a>
+  <nav class="links" aria-label="Main"><a href="#fit">Will it fit?</a><a href="#pieces">All pieces</a><a href="#visit">Visit us</a></nav>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Main"><a href="#fit">Will it fit?</a><a href="#pieces">All pieces</a><a href="#visit">Visit us</a></nav></details>
+</header>
+<main>
+<section data-page="home" class="hero" aria-label="Featured pieces">
+  <h1 class="sr">Sakan furniture, made to fit your room</h1>
+  <div class="rail" id="rail" tabindex="0" aria-label="Featured pieces, swipe or use the arrow keys"></div>
+  <div class="plate">
+    <div class="who" aria-live="polite"><p id="h-what"></p><p class="price" id="h-price"></p></div>
+    <div class="dots" id="h-fabrics" role="group" aria-label="Fabric"></div>
+    <div class="go"><button type="button" class="btn" id="h-open">See size and fabric</button>
+      <div class="arrows"><button type="button" data-step="-1" aria-label="Previous piece"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M24 14H4m8-8-8 8 8 8"/></svg></button><button type="button" data-step="1" aria-label="Next piece"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M4 14h20m-8-8 8 8-8 8"/></svg></button></div></div>
+  </div>
+</section>
+
+<section data-page="room" class="fit" id="fit">
+  <div class="fit-say">
+    <h2>Will it fit?</h2>
+    <p>Set the size of your room. Drag the red corner, or use the sliders.</p>
+    <div class="slides"><label>Room width<output id="o-w"></output><input type="range" id="r-w" min="160" max="600" step="10" value="440"></label>
+      <label>Room depth<output id="o-d"></output><input type="range" id="r-d" min="160" max="500" step="10" value="360"></label></div>
+    <fieldset class="which"><legend class="sr">Sofa</legend><div id="which"></div></fieldset>
+  </div>
+  <div class="plan"><svg id="plan" viewBox="-14 -14 640 540" role="img" aria-label="Plan of your room with the sofa drawn to scale"></svg></div>
+  <div class="verdict" aria-live="polite"><p class="big" id="v-big"></p><ul id="v-list"></ul><div class="acts"><button type="button" class="btn red" id="v-ask">Ask about this</button><button type="button" class="btn line" id="v-swap" hidden></button></div></div>
+</section>
+
+<section data-page="pieces" class="all" id="pieces">
+  <div class="all-head"><h2>All pieces</h2>
+    <div class="filters"><div role="group" aria-label="Type" id="f-type"></div><label class="under">Price <select id="f-price"><option value="99999">Any price</option><option value="1000">Under AED 1,000</option><option value="2500">Under AED 2,500</option><option value="5500">Under AED 5,500</option></select></label></div></div>
+  <ul class="grid" id="grid"></ul>
+  <p class="none" id="none" hidden>Nothing at that price in this group. <button type="button" id="reset">Show all pieces</button></p>
+</section>
+
+<section data-page="home visit" class="visit" id="visit">
+  <h2>Sit on it first</h2>
+  <div class="visit-in">
+    <div><p class="lead">Every sofa on this page is on the floor in Al Quoz. Bring your room size and we will mark it out with tape.</p><button type="button" class="btn red" id="b-visit">Book a showroom visit</button></div>
+    <dl><div><dt>Showroom</dt><dd>Street 8, Al Quoz 3, Dubai</dd></div><div><dt>Open</dt><dd>Every day, 10 am to 9 pm</dd></div><div><dt>In stock</dt><dd>At your home in 3 to 5 working days</dd></div><div><dt>In your fabric</dt><dd>Made in 4 to 8 weeks</dd></div></dl>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <p class="logo">Sakan</p>
+  <p>Furniture showroom<br>Al Quoz, Dubai</p>
+  <p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The business, prices and availability are made up. <a href="/">See all demos</a></p>
+<nav class="legal-links" aria-label="Policies"><a href="/furniture/privacy/">Privacy policy</a><a href="/furniture/terms/">Terms</a><a href="/furniture/cookies/">Cookies</a><a href="/furniture/delivery-care/">Delivery, returns and care</a></nav>
+</footer>
+<dialog id="sheet" aria-labelledby="s-name" data-lenis-prevent></dialog>
+<a class="demo-tag" href="/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>
