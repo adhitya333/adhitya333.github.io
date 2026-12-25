@@ -9,22 +9,23 @@
 <link rel="preload" href="/assets/hanken-CaVRRdDk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/img/detailing/hood-phone.webp" as="image" media="(max-width:700px)">
 <link rel="preload" href="/img/detailing/hood.webp" as="image" media="(min-width:701px)">
-  <script type="module" crossorigin src="/assets/detailing-DM_tN0O2.js"></script>
+  <script type="module" crossorigin src="/assets/detailing-B16hzRuv.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/preload-helper-BlTxHScW.js">
   <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
   <link rel="modulepreload" crossorigin href="/assets/chat-jQYo1OqQ.js">
-  <link rel="stylesheet" crossorigin href="/assets/base-Bm8RsE5y.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-D8k4wFZk.css">
 <link rel="stylesheet" crossorigin href="/assets/chat-BpwzQr7E.css">
-  <link rel="stylesheet" crossorigin href="/assets/detailing-atCcB71m.css">
+  <link rel="stylesheet" crossorigin href="/assets/detailing-CMOeybI7.css">
   
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a class="brand" href="/detailing/">Lamaa</a>
-  <nav class="links" aria-label="Main"><a href="#package">Your package</a><a href="#film">Paint film</a><a href="#summer">Summer care</a><a class="pill" href="#book">Book a day</a></nav>
-  <details class="menu"><summary>Menu</summary><nav aria-label="Main"><a href="#package">Your package</a><a href="#film">Paint film</a><a href="#summer">Summer care</a><a href="#book">Book a day</a></nav></details>
+  <nav class="links" aria-label="Main"><a href="/detailing/">Home</a><a href="#package">Your package</a><a href="#film">Paint film</a><a href="#summer">Summer care</a><a class="pill" href="#book">Book a day</a></nav>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Main"><a href="/detailing/">Home</a><a href="#package">Your package</a><a href="#film">Paint film</a><a href="#summer">Summer care</a><a href="#book">Book a day</a></nav></details>
 </header>
 <main id="main">
   <section data-page="home" class="hero" aria-labelledby="h1">
@@ -43,7 +44,15 @@
     </div>
   </section>
 
-  <section data-page="package" id="package" aria-labelledby="h-pack">
+  <section data-page="home" class="water" id="water" aria-labelledby="h-water">
+    <div class="water-top"><h2 id="h-water">Throw water <b>at both sides.</b></h2>
+      <p>Same paint, same bucket. Left has nothing on it. Right has our ceramic coating.</p></div>
+    <div class="panel" id="panel" role="img" aria-label="Car paint in two halves. Water lies flat and dries to marks on the bare half, and rolls off the coated half."><span>Bare paint</span><span>Ceramic coating</span></div>
+    <div class="water-bar"><button type="button" class="pill" id="throw">Throw water</button><button type="button" class="pill line" id="wash">Dry it</button>
+      <div class="paints" role="group" aria-label="Paint colour"><button type="button" style="--c:#14305e" aria-label="Blue" aria-pressed="true"></button><button type="button" style="--c:#8f1620" aria-label="Red" aria-pressed="false"></button><button type="button" style="--c:#2b2f33" aria-label="Graphite" aria-pressed="false"></button></div></div>
+  </section>
+
+  <section data-page="package home" id="package" aria-labelledby="h-pack">
     <h2 id="h-pack">Two questions, <b>one price.</b></h2>
     <div class="pack">
       <div>
@@ -61,12 +70,7 @@
     </div>
   </section>
 
-  <section data-page="home" class="beads" aria-labelledby="h-beads">
-    <picture><source media="(max-width:700px)" srcset="/img/detailing/beads-phone.webp"><img src="/img/detailing/beads.webp" width="1200" height="825" loading="lazy" alt="Water standing in round beads on a silver car door"></picture>
-    <h2 id="h-beads">Water sits on top. <b>So does the dirt.</b></h2>
-  </section>
-
-  <section data-page="film" id="film" aria-labelledby="h-film">
+  <section data-page="film home" id="film" aria-labelledby="h-film">
     <div class="film-head">
       <h2 id="h-film">Clear film, <b>only where you want it.</b></h2>
       <p>Tap the parts of the car. The film takes the stone chips so your paint does not. It lasts about 7 years.</p>
@@ -80,7 +84,7 @@
     </div>
   </section>
 
-  <section data-page="summer" id="summer" aria-labelledby="h-summer">
+  <section data-page="summer home" id="summer" aria-labelledby="h-summer">
     <h2 id="h-summer">Get through <b>a UAE summer.</b></h2>
     <div class="months" role="tablist" aria-label="Month" id="months"></div>
     <div class="month" id="month" role="tabpanel" tabindex="0"></div>

@@ -5,33 +5,34 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Naql, home and office moving in Dubai (demo)</title>
 <meta name="description" content="Fill the truck with your things and see the price, team and hours. A demo site.">
-<meta name="theme-color" content="#fff3cf">
-<link rel="preload" href="/assets/bricolage-CSj8YlpE.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="/assets/movers-CnwHT5AG.js"></script>
+<meta name="theme-color" content="#e6e9e7">
+<link rel="preload" href="/assets/hanken-CaVRRdDk.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/movers-BxXlIcSi.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/preload-helper-BlTxHScW.js">
   <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
   <link rel="modulepreload" crossorigin href="/assets/chat-jQYo1OqQ.js">
-  <link rel="stylesheet" crossorigin href="/assets/base-Bm8RsE5y.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-D8k4wFZk.css">
 <link rel="stylesheet" crossorigin href="/assets/chat-BpwzQr7E.css">
-  <link rel="stylesheet" crossorigin href="/assets/movers-shTic_-h.css">
+  <link rel="stylesheet" crossorigin href="/assets/movers-D4i1D2z3.css">
   
 </head>
 <body>
 <a class="skip" href="#fill">Skip to the truck</a>
 <header class="bar">
   <a class="brand" href="/movers/">Naql</a>
-  <nav class="links" aria-label="Main"><a href="#fill">Fill the truck</a><a href="#plan">Price my day</a><a href="#week">Moving week</a></nav>
-  <details class="menu"><summary>Menu</summary><nav><a href="#fill">Fill the truck</a><a href="#plan">Price my day</a><a href="#week">Moving week</a></nav></details>
+  <nav class="links" aria-label="Main"><a href="/movers/">Home</a><a href="#fill">Fill the truck</a><a href="#plan">Price my day</a><a href="#day">The day</a><a href="#week">Moving week</a></nav>
+  <details class="menu"><summary>Menu</summary><nav><a href="/movers/">Home</a><a href="#fill">Fill the truck</a><a href="#plan">Price my day</a><a href="#day">The day</a><a href="#week">Moving week</a></nav></details>
 </header>
 <main>
   <section data-page="home" id="fill" class="fill">
-    <h1>Fill the truck.</h1>
-    <p class="lead">Moving a home or office in Dubai? Tap what you have and see the price.</p>
+    <div class="first"><h1>Your home, packed and priced</h1>
+    <p class="lead">Pick your home size or tap what you own. The truck loads and the price follows.</p></div>
     <div class="chips quick" role="group" aria-label="Quick start"></div>
     <div class="yard">
       <div class="scene">
-        <svg class="truck" viewBox="0 0 660 300" role="img" aria-label="Your truck"></svg>
+        <div class="truck" id="truck" role="img" aria-label="Your truck"></div><p id="lab" class="lab"></p>
         <div class="readout" aria-live="polite"><div><strong id="price">Empty truck</strong><span id="detail">Tap something below to load it</span></div><a class="btn" href="#plan">Price my day</a></div>
       </div>
       <div class="tabs" role="group" aria-label="Rooms"></div>
@@ -40,7 +41,7 @@
     </div>
   </section>
 
-  <section data-page="plan" id="plan" class="plan" aria-labelledby="plan-h">
+  <section data-page="plan home" id="plan" class="plan" aria-labelledby="plan-h">
     <form id="book" novalidate>
       <h2 id="plan-h">Where and when?</h2>
       <div class="ends">
@@ -66,7 +67,18 @@
     </div>
   </section>
 
-  <section data-page="week" id="week" class="weeklist" aria-labelledby="week-h">
+  <section data-page="day home" id="day" class="dayplan" aria-labelledby="day-h">
+    <div class="day-top"><h2 id="day-h">What happens on the day</h2><p class="lead">A two bedroom flat, start to finish. Sample times.</p></div>
+    <ol>
+      <li><b>8:00</b><h3>We protect the building</h3><p>Lift pads, floor cover and corner guards go up before anything moves.</p></li>
+      <li><b>8:30</b><h3>Wrap and take apart</h3><p>Beds and wardrobes come down. Screws go in a labelled bag taped to the frame.</p></li>
+      <li><b>11:30</b><h3>Load, heavy things first</h3><p>In the same order as the truck above, strapped to the wall rails.</p></li>
+      <li><b>13:30</b><h3>Drive and unload</h3><p>Each box goes to the room written on it.</p></li>
+      <li><b>15:00</b><h3>Put it back together</h3><p>Beds first. We take the empty boxes with us.</p></li>
+    </ol>
+  </section>
+
+  <section data-page="week home" id="week" class="weeklist" aria-labelledby="week-h">
     <img src="/img/movers/boxes.webp" width="1000" height="750" loading="lazy" alt="Taped boxes and house plants ready for a move">
     <div>
       <h2 id="week-h">Your moving week</h2>

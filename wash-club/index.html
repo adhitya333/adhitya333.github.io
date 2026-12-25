@@ -5,54 +5,43 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Raff: weekly laundry on a plan in Dubai (demo)</title>
 <meta name="description" content="Demo site. One bag a week, washed, ironed and back on the day you choose.">
-<meta name="theme-color" content="#2447f5">
-<link rel="preload" href="/assets/gabarito-ZpvQqcqY.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="/assets/wash-club-Bve_pyQO.js"></script>
+<meta name="theme-color" content="#e9eef4">
+<link rel="preload" href="/assets/figtree-D_ZTVpCC.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/wash-club-B-39jjkf.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/preload-helper-BlTxHScW.js">
   <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
   <link rel="modulepreload" crossorigin href="/assets/chat-jQYo1OqQ.js">
-  <link rel="stylesheet" crossorigin href="/assets/base-Bm8RsE5y.css">
+  <link rel="stylesheet" crossorigin href="/assets/base-D8k4wFZk.css">
 <link rel="stylesheet" crossorigin href="/assets/chat-BpwzQr7E.css">
-  <link rel="stylesheet" crossorigin href="/assets/wash-club-Fs5H5z4p.css">
+  <link rel="stylesheet" crossorigin href="/assets/wash-club-Dg85SMJ2.css">
   
 </head>
 <body>
 <a class="skip" href="#build">Skip to build your week</a>
 <header class="top">
   <a class="brand" href="/wash-club/">raff</a>
-  <nav class="links" aria-label="Main"><a href="#build">Build your week</a><a href="#track">Track a bag</a><a href="#prices">Bags and prices</a></nav>
-  <a class="btn small coral" href="#book">Start</a>
-  <details class="menu"><summary>Menu</summary><nav aria-label="Phone"><a href="#build">Build your week</a><a href="#track">Track a bag</a><a href="#manage">Skip or pause</a><a href="#prices">Bags and prices</a></nav></details>
+  <nav class="links" aria-label="Main"><a href="/wash-club/">Home</a><a href="#build">Build your week</a><a href="#track">Track a bag</a><a href="#prices">Bags and prices</a></nav>
+  <a class="btn small blue" href="#book">Start</a>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Phone"><a href="/wash-club/">Home</a><a href="#build">Build your week</a><a href="#track">Track a bag</a><a href="#manage">Skip or pause</a><a href="#prices">Bags and prices</a></nav></details>
 </header>
 <main>
   <section data-page="home" class="hero">
     <div class="hero-text">
       <h1>Laundry day?<br>Gone.</h1>
       <p>Fill one bag a week. We collect it, wash it, iron it and bring it back folded on the day you pick. From AED 99 a week in Dubai.</p>
-      <a class="btn coral" href="#build">Build your week</a>
+      <a class="btn blue" href="#build">Build your week</a>
     </div>
-    <div class="hero-art">
-      <div class="arch"><img src="/img/wash-club/held.webp" width="800" height="900" alt="A neat stack of folded jeans held in two hands" fetchpriority="high"></div>
-      <p class="ping a"><b>Raff</b> Your clothes are at the door.</p>
-      <p class="ping b"><b>Thursday</b> Washed, ironed, folded.</p>
-    </div>
+    <div class="hero-art"><div class="drum" id="drum" role="img" aria-label="Clothes turning behind the glass door of a washing machine"></div></div>
   </section>
 
   <section data-page="home" class="build" id="build" aria-labelledby="h-build">
     <h2 id="h-build">Build your week</h2>
-    <p class="lead">Tap who lives with you and what you wash. The bag fills as you go.</p>
+    <p class="lead">Tap who lives with you and what you wash. The machine fills as you go.</p>
     <div class="builder">
       <aside class="result" aria-live="polite">
-        <svg class="bag" viewBox="0 0 240 280" role="img" aria-labelledby="bag-t">
-          <title id="bag-t">Laundry bag</title>
-          <clipPath id="cp"><path d="M70 62C40 100 18 150 18 196c0 52 30 74 102 74s102-22 102-74c0-46-22-96-52-134z"/></clipPath>
-          <path class="bag-back" d="M70 62C40 100 18 150 18 196c0 52 30 74 102 74s102-22 102-74c0-46-22-96-52-134z"/>
-          <g clip-path="url(#cp)" id="layers"></g>
-          <path class="bag-line" d="M70 62C40 100 18 150 18 196c0 52 30 74 102 74s102-22 102-74c0-46-22-96-52-134z"/>
-          <path class="bag-neck" d="M70 62 58 18c20 12 30-8 46 2s22 4 36-2 26 14 42 2l-12 42z"/>
-          <path class="bag-string" d="M64 60h112M150 60c14 16 6 34 20 50"/>
-        </svg>
+        <div class="drum small" id="load" role="img" aria-label="Your clothes in the machine"></div>
         <div class="numbers">
           <p class="kg"><b id="kg">0</b> kg a week</p>
           <p class="bagname" id="bagname"></p>
@@ -83,7 +72,13 @@
     </div>
   </section>
 
-  <section data-page="track" class="track-sec" id="track" aria-labelledby="h-track">
+  <section data-page="home" class="stack" aria-labelledby="h-stack">
+    <img src="/img/wash-club/held.webp" width="800" height="900" loading="lazy" alt="A neat stack of folded jeans held in two hands">
+    <div><h2 id="h-stack">What comes back</h2>
+      <ul><li><h3>Folded by drawer</h3><p>Each person gets their own pile, tied with paper.</p></li><li><h3>Shirts on hangers</h3><p>Pressed and buttoned at the collar.</p></li><li><h3>Lost socks, found</h3><p>Singles are kept and returned with your next bag.</p></li></ul></div>
+  </section>
+
+  <section data-page="track home" class="track-sec" id="track" aria-labelledby="h-track">
     <div class="track-head"><h2 id="h-track">Follow your bag</h2><p>Press play to see a week, and the messages you get on the way.</p></div>
     <div class="tracker">
       <div class="map">
@@ -99,13 +94,13 @@
       </div>
       <div class="side">
         <ol class="stages" id="stages"></ol>
-        <button type="button" class="btn coral wide" id="play">Play the week</button>
+        <button type="button" class="btn blue wide" id="play">Play the week</button>
       </div>
       <ul class="msgs" id="msgs" aria-label="Messages you receive"></ul>
     </div>
   </section>
 
-  <section data-page="track" class="manage" id="manage" aria-labelledby="h-manage">
+  <section data-page="track home" class="manage" id="manage" aria-labelledby="h-manage">
     <div>
       <h2 id="h-manage">Away next week? Skip it.</h2>
       <p class="lead">Tap a week to skip it, pause the whole plan, or change bag size. No calls, no fees.</p>
@@ -120,7 +115,7 @@
     </div>
   </section>
 
-  <section data-page="prices" class="prices" id="prices" aria-labelledby="h-prices">
+  <section data-page="prices home" class="prices" id="prices" aria-labelledby="h-prices">
     <h2 id="h-prices">Four bags. One price each week.</h2>
     <div class="bags" id="bags"></div>
     <p class="fine">Washing, ironing, folding, pickup and delivery included. Extra weight is AED 11 a kilo. Sample prices.</p>
@@ -134,7 +129,7 @@
       <label>Your name<input name="name" autocomplete="name" required maxlength="60"></label>
       <label>Mobile number<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+971 50 000 0100" pattern="[+0-9 ()\-]{7,20}"></label>
       <label>Area<select name="area" autocomplete="address-level2"><option>Dubai Marina</option><option>Jumeirah Village Circle</option><option>Downtown</option><option>Al Barsha</option><option>Mirdif</option><option>Arabian Ranches</option></select></label>
-      <button class="btn coral wide" type="submit">Book my first pickup</button>
+      <button class="btn blue wide" type="submit">Book my first pickup</button>
       <button class="linkbtn" type="button" id="ask">Or ask in the chat first</button>
     </form>
     <div class="done" id="done" tabindex="-1" hidden>

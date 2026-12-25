@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Burghi, hardware and tools in Deira, Dubai (demo)</title>
+<meta name="description" content="Take tools off the wall, get a list for your job, find the right screw and price a trade order. A demo site.">
+<meta name="theme-color" content="#efb10c">
+<link rel="preload" href="/assets/archivo-DY7AcnAa.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/hardware-NpEXOaxt.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/preload-helper-BlTxHScW.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="modulepreload" crossorigin href="/assets/chat-jQYo1OqQ.js">
+  <link rel="stylesheet" crossorigin href="/assets/base-D8k4wFZk.css">
+<link rel="stylesheet" crossorigin href="/assets/chat-BpwzQr7E.css">
+  <link rel="stylesheet" crossorigin href="/assets/hardware-Rwg5x7In.css">
+  
+</head>
+<body>
+<a class="skip" href="#jobs">Skip to the job lists</a>
+<header class="top">
+  <a class="brand" href="/hardware/">burghi</a>
+  <nav class="links" aria-label="Main"><a href="/hardware/">Home</a><a href="#jobs">Jobs</a><a href="#screws">Screw finder</a><a href="#tools">Tools</a><a href="#trade">Trade</a><a href="#visit">Visit</a></nav>
+  <button type="button" class="bagbtn" id="openBag">Basket <b id="bagN">0</b></button>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Main"><a href="/hardware/">Home</a><a href="#jobs">Jobs</a><a href="#screws">Screw finder</a><a href="#tools">Tools</a><a href="#trade">Trade</a><a href="#visit">Visit</a></nav></details>
+</header>
+<main>
+  <section data-page="home" class="hero" id="wall" aria-labelledby="h1">
+    <div class="say"><h1 id="h1">Take it off the wall</h1><p>Tap a tool to turn it in your hand. Then tell us the job and we light up what you need.</p></div>
+    <div class="wallstage" id="stage" role="img" aria-label="A yellow pegboard wall with sixteen real tools hanging on it"></div>
+    <div class="card" id="card" hidden aria-live="polite"><button type="button" class="x" id="putBack" aria-label="Put it back">&times;</button><h2 id="cName"></h2><p id="cUse"></p><p class="spec" id="cSpec"></p><div class="buyrow"><strong id="cPrice"></strong><button type="button" class="btn" id="cAdd">Add to basket</button></div></div>
+    <div class="jobbar" role="group" aria-label="Light up the tools for a job" id="jobbar"></div>
+  </section>
+
+  <section data-page="jobs home" class="jobs" id="jobs" aria-labelledby="h-jobs">
+    <div><h2 id="h-jobs">What are you fixing?</h2><div class="picks" id="jobPick" role="group" aria-label="Job"></div><p class="tip" id="jobTip"></p></div>
+    <div class="list"><p class="listhead"><b id="jobName"></b><span id="jobTime"></span></p><p class="hint">Untick what you already own.</p><ul id="jobList"></ul>
+      <div class="buyrow"><strong id="jobTotal" aria-live="polite"></strong><button type="button" class="btn" id="jobAdd">Add the list</button></div></div>
+  </section>
+
+  <section data-page="screws home" class="screws" id="screws" aria-labelledby="h-screws">
+    <div class="screws-top"><h2 id="h-screws">Which screw holds it?</h2><p>Knock on the wall, pick what it is made of and how heavy the thing is.</p></div>
+    <div class="finder">
+      <div class="controls"><div class="picks" id="wallPick" role="group" aria-label="Wall"></div>
+        <label class="kg"><span>It weighs <output id="kgOut"></output></span><input type="range" id="kg" min="1" max="100" value="18"></label>
+        <div class="answer" aria-live="polite" id="answer"></div></div>
+      <svg id="cut" viewBox="0 0 640 420" role="img" aria-label="The wall cut open, with the screw in it"></svg>
+    </div>
+  </section>
+
+  <section data-page="tools home" class="tools" id="tools" aria-labelledby="h-tools">
+    <div class="tools-top"><h2 id="h-tools">On the wall today</h2><div class="picks" id="groupPick" role="group" aria-label="Kind of tool"></div></div>
+    <ul id="grid"></ul>
+    <a class="all" href="#tools">See all 16 tools</a>
+  </section>
+
+  <section data-page="trade home" class="trade" id="trade" aria-labelledby="h-trade">
+    <div><h2 id="h-trade">Buying for a site? Paste your list.</h2><p>Any format, one thing per line. You get a trade price now and a person checks it before you pay.</p>
+      <label for="paste" class="sr">Your list</label><textarea id="paste" rows="8" maxlength="4000" spellcheck="false">10 hammers
+4 x cordless drill
+gloves 60 pairs
+Tape measure 5 m x 12
+wooden ladder 3
+masonry bit 8 mm x 40
+cement mixer</textarea></div>
+    <div class="quote" aria-live="polite"><ul id="qLines"></ul><p class="miss" id="qMiss"></p><div class="breaks" id="qBreaks"></div><dl id="qSum"></dl><button type="button" class="btn" id="qSend">Send this list to the trade desk</button><p class="sent" id="qSent" hidden></p></div>
+  </section>
+
+  <section data-page="visit home" class="visit" id="visit" aria-labelledby="h-visit">
+    <h2 id="h-visit">Come to the counter</h2>
+    <ul><li><h3>Paint mixed while you wait</h3><p>Bring a chip, a cushion or a photo.</p></li><li><h3>Keys cut in five minutes</h3><p>House, padlock and most car blanks.</p></li><li><h3>Tools for rent</h3><p>Tile cutter, big drill, sander. From AED 45 a day.</p></li><li><h3>Same day delivery</h3><p>Order before 14:00 in Dubai. Free from AED 200.</p></li></ul>
+    <dl><div><dt>Shop</dt><dd>Naif Road, Deira, Dubai</dd></div><div><dt>Saturday to Thursday</dt><dd>7:00 to 21:00</dd></div><div><dt>Friday</dt><dd>14:00 to 21:00</dd></div></dl>
+  </section>
+</main>
+<dialog class="bag" id="bag" aria-labelledby="h-bag">
+  <div class="bag-in"><button type="button" class="x" id="closeBag" aria-label="Close">&times;</button><h2 id="h-bag">Your basket</h2><ul id="bagList"></ul><p class="sum" id="bagSum" aria-live="polite"></p>
+    <form id="order"><fieldset class="picks"><legend class="sr">How you get it</legend><label><input type="radio" name="how" value="Pick up in 30 minutes" checked><span>Pick up in 30 minutes</span></label><label><input type="radio" name="how" value="Deliver today"><span>Deliver today</span></label></fieldset>
+      <label>Name<input name="name" autocomplete="name" required maxlength="60"></label><label>Phone<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+971 50 000 0100" pattern="\+?[0-9 ()\-]{7,20}"></label>
+      <button class="btn" type="submit">Place the order</button></form>
+    <div id="placed" hidden tabindex="-1"><p id="placedText"></p><p>This is a demo, so nothing is really ordered. <a href="/desk/" target="_blank">See what the staff receive</a></p></div></div>
+</dialog>
+<footer><p class="brand">burghi</p><p>Burghi means screw in Arabic.</p><p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The business, prices and availability are made up. <a href="/shops/">See all demos</a></p><nav class="legal-links" aria-label="Policies"><a href="/hardware/privacy/">Privacy policy</a><a href="/hardware/terms/">Terms</a><a href="/hardware/cookies/">Cookies</a><a href="/hardware/returns/">Returns and faulty tools</a></nav>
+</footer>
+<a class="demo-tag" href="/shops/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>

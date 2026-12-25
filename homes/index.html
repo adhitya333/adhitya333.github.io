@@ -7,27 +7,46 @@
 <meta name="description" content="Say the home you want in one sentence and see it. A fictional property agency demo by Verlyn Tech.">
 <meta name="theme-color" content="#ffffff">
 <link rel="preload" href="/assets/onest-Dun_Rd-l.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="/assets/homes-BU0AOJPw.js"></script>
+<link rel="preload" href="/img/tour/lounge-s.webp" as="fetch" crossorigin>
+  <script type="module" crossorigin src="/assets/homes-D4v8uIh1.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/preload-helper-BlTxHScW.js">
   <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
   <link rel="modulepreload" crossorigin href="/assets/chat-jQYo1OqQ.js">
-  <link rel="stylesheet" crossorigin href="/assets/base-Bm8RsE5y.css">
+  <link rel="modulepreload" crossorigin href="/assets/pano-CaqSqcYf.js">
+  <link rel="stylesheet" crossorigin href="/assets/base-D8k4wFZk.css">
 <link rel="stylesheet" crossorigin href="/assets/chat-BpwzQr7E.css">
-  <link rel="stylesheet" crossorigin href="/assets/homes-0yBpqwT5.css">
+  <link rel="stylesheet" crossorigin href="/assets/homes-Drc31CAL.css">
   
+  <link rel="stylesheet" crossorigin href="/assets/pano-DtmiuUfz.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a class="brand" href="/homes/">Barr</a>
-  <nav class="links" aria-label="Main"><a href="#results">Homes</a><a href="#sell">List your home</a><button type="button" data-chat>Ask us</button></nav>
+  <nav class="links" aria-label="Main"><a href="/homes/">Home</a><a href="#model">Walk-through</a><a href="#search">Homes</a><a href="#sell">List your home</a><button type="button" data-chat>Ask us</button></nav>
   <button type="button" class="saved-btn" id="savedBtn">Saved <b id="savedN">0</b></button>
-  <details class="menu"><summary>Menu</summary><nav><a href="#results">Homes</a><a href="#sell">List your home</a><a href="#main" data-chat>Ask us</a></nav></details>
+  <details class="menu"><summary>Menu</summary><nav><a href="/homes/">Home</a><a href="#model">Walk-through</a><a href="#search">Homes</a><a href="#sell">List your home</a><a href="#main" data-chat>Ask us</a></nav></details>
 </header>
 <main id="main">
-  <section data-page="home" class="hero" aria-label="Search">
-    <h1 id="sentence">I want to buy a villa with 3 or more bedrooms in any area under AED 6m.</h1>
+  <section data-page="home" class="open" id="walk" aria-labelledby="openTitle">
+    <div class="pano" id="pano"></div>
+    <div class="open-copy">
+      <h1 id="openTitle">Walk in before you visit</h1>
+      <p>Real rooms, photographed all the way round. Drag to look, tap a door to walk.</p>
+      <div><button type="button" class="solid light" id="enter">Walk through this home</button><a href="#search">Search homes</a></div>
+    </div>
+    <p class="open-home"><b>The Terrace House</b><span>Dubai Hills, AED 7,900,000</span></p>
+  </section>
+  <section data-page="home" id="model" aria-labelledby="modelTitle">
+    <div class="model-copy"><h2 id="modelTitle">Take the roof off</h2><p>See how the rooms fit together, then tap one to stand in it.</p></div>
+    <div class="stage" id="villa"></div>
+    <div class="levels" role="group" aria-label="Part of the house"><button type="button" aria-pressed="true">Outside</button><button type="button" aria-pressed="false">Upstairs</button><button type="button" aria-pressed="false">Ground floor</button></div>
+    <dl class="quick"><div><dt>Bedrooms</dt><dd>2</dd></div><div><dt>Inside</dt><dd>2,700 sq ft</dd></div><div><dt>Pool</dt><dd>Indoor</dd></div><div><dt>Price</dt><dd>AED 7.9m</dd></div></dl>
+  </section>
+  <section data-page="home" class="hero" id="search" aria-label="Search">
+    <h2 id="sentence">I want to buy a villa with 3 or more bedrooms in any area under AED 6m.</h2>
     <div class="tally"><p><b id="count">0</b> <span id="countWord">homes fit</span></p><button type="button" id="share">Copy this search</button></div>
   </section>
   <section data-page="home" id="results" aria-label="Matching homes">
@@ -35,7 +54,12 @@
     <ul id="grid"></ul>
     <p class="note">Sample homes, prices and photos for this demo.</p>
   </section>
-  <section data-page="sell" id="sell">
+  <section data-page="home" id="prices" aria-labelledby="pricesTitle">
+    <div><h2 id="pricesTitle">What your money buys</h2><p>Slide the budget. The bars show how much home it gets you in each area.</p>
+    <label class="budget">Budget <output id="budgetOut"></output><input type="range" id="budget" min="1" max="15" step="0.5" value="4"></label></div>
+    <ul id="buys"></ul>
+  </section>
+  <section data-page="sell home" id="sell">
     <div>
       <h2>What could your home sell for?</h2>
       <p>Three answers give you a rough range. An agent confirms it after seeing the home.</p>
@@ -54,6 +78,13 @@
   <p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The business, prices and availability are made up. <a href="/property/">See all demos</a></p>
 <nav class="legal-links" aria-label="Policies"><a href="/homes/privacy/">Privacy policy</a><a href="/homes/terms/">Terms</a><a href="/homes/cookies/">Cookies</a><a href="/homes/disclaimer/">Property disclaimer</a></nav>
 </footer>
+<dialog id="tour" aria-label="Walk through The Terrace House">
+  <div class="tour-view"></div>
+  <p class="tour-room" aria-live="polite"><b></b><span></span></p>
+  <button type="button" class="close" id="leave">Close</button>
+  <svg class="mini" viewBox="-10 -5 25 11" role="group" aria-label="Floor plan. Tap a room to go there."></svg>
+  <button type="button" class="solid light" id="tourBook">Book a viewing</button>
+</dialog>
 <dialog id="picker" aria-labelledby="pickTitle"><div class="pick"><h2 id="pickTitle"></h2><ul id="pickList"></ul></div></dialog>
 <dialog id="sheet" aria-label="Home details"><button type="button" class="close" data-close>Close</button><div id="sheetBody"></div></dialog>
 <dialog id="compare" aria-label="Saved homes side by side"><button type="button" class="close" data-close>Close</button><div id="compareBody"></div></dialog>

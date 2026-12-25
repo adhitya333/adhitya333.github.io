@@ -7,22 +7,24 @@
 <meta name="description" content="Start from your commute and your rent, and see which parts of Dubai fit. A fictional rental agency demo by Verlyn Tech.">
 <meta name="theme-color" content="#e8eef0">
 <link rel="preload" href="/assets/familjen-CfZa4wxB.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="/assets/areas-C_DljmBO.js"></script>
+  <script type="module" crossorigin src="/assets/areas-CBCaBhaJ.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
   <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
   <link rel="modulepreload" crossorigin href="/assets/chat-jQYo1OqQ.js">
-  <link rel="stylesheet" crossorigin href="/assets/base-Bm8RsE5y.css">
+  <link rel="modulepreload" crossorigin href="/assets/pano-CaqSqcYf.js">
+  <link rel="stylesheet" crossorigin href="/assets/base-D8k4wFZk.css">
 <link rel="stylesheet" crossorigin href="/assets/chat-BpwzQr7E.css">
-  <link rel="stylesheet" crossorigin href="/assets/areas-Dq4bl4Bt.css">
+  <link rel="stylesheet" crossorigin href="/assets/areas-B4mpcsNj.css">
   
+  <link rel="stylesheet" crossorigin href="/assets/pano-DtmiuUfz.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a class="brand" href="/areas/">Hayy<i></i></a>
-  <nav class="links" aria-label="Main"><a href="#list">Areas that fit</a><a href="#how">How we work</a><button type="button" data-chat>Ask us</button></nav>
-  <details class="menu"><summary>Menu</summary><nav><a href="#list">Areas that fit</a><a href="#how">How we work</a><a href="#main" data-chat>Ask us</a></nav></details>
+  <nav class="links" aria-label="Main"><a href="/areas/">Home</a><a href="#list">Areas</a><a href="#flats">Look inside</a><a href="#free">Free now</a><a href="#cash">Moving costs</a><a href="#how">How we work</a><button type="button" data-chat>Ask us</button></nav>
+  <details class="menu"><summary>Menu</summary><nav><a href="/areas/">Home</a><a href="#list">Areas</a><a href="#flats">Look inside</a><a href="#free">Free now</a><a href="#cash">Moving costs</a><a href="#how">How we work</a><a href="#main" data-chat>Ask us</a></nav></details>
 </header>
 <main id="main">
   <div class="finder" data-page="home">
@@ -39,18 +41,44 @@
     <div class="mapbox">
       <svg id="map" role="group" aria-label="Sample map of Dubai. The ranked list below has the same areas."></svg>
       <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">&minus;</button></div>
+      <div class="clock"><button type="button" id="day" aria-label="Play a weekday"><svg viewBox="0 0 24 24" width="22" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15l12-7.5z"/></svg></button><label><span>Leave at <b id="hourOut">08:00</b> <i id="hourSay"></i></span><input type="range" id="hour" min="6" max="23" step="0.5" value="8"></label></div>
       <p class="maptag">Simplified map. Sample drive times. Tap an area.</p>
     </div>
-    <section data-page="list" id="list" aria-labelledby="listTitle">
+    <section data-page="list home" id="list" aria-labelledby="listTitle">
       <h2 id="listTitle">What matters to you?</h2>
       <div id="weights" role="group" aria-label="Sort by what matters"></div>
       <ol id="rank"></ol>
+      <a class="all" href="#list">See all 15 areas</a>
       <p class="note">Rents and travel times are samples for this demo.</p>
     </section>
   </div>
-  <section data-page="how" id="how">
+  <section data-page="flats home" id="flats" aria-labelledby="flatsTitle">
+    <div class="flat-view"><div class="pano" id="pano"></div><p class="drag">Drag to look around</p></div>
+    <div class="flat-text">
+      <h2 id="flatsTitle">Stand in the flat first</h2>
+      <p>Real 360 degree photos, so you only drive to the ones you like.</p>
+      <div class="pick" id="flatPick" role="group" aria-label="Choose a flat"></div>
+      <dl id="flatFacts"></dl>
+      <button type="button" class="solid" id="flatAsk">Ask to view this flat</button>
+    </div>
+  </section>
+  <section data-page="free home" id="free" aria-labelledby="freeTitle">
+    <div class="free-top"><h2 id="freeTitle">Free this week</h2><p id="freeSay"></p></div>
+    <ul id="freeList"></ul>
+  </section>
+  <section data-page="cost home" id="cash" aria-labelledby="cashTitle">
+    <div><h2 id="cashTitle">How much cash on moving day?</h2><p>The rent is only part of it. Move the slider and see the whole amount before you view anything.</p></div>
+    <form id="quick">
+      <label>Rent a year <output id="qRent"></output><input type="range" name="rent" min="30000" max="300000" step="5000" value="95000"></label>
+      <fieldset><legend>Number of cheques</legend><div class="pick" id="qCheques"></div></fieldset>
+      <p class="big-total" aria-live="polite"><span>You need about</span><b id="qTotal"></b></p>
+      <div class="stack" id="qStack" aria-hidden="true"></div><dl class="costs" id="qRows"></dl>
+      <p class="note">Sample estimates for a flat without furniture.</p>
+    </form>
+  </section>
+  <section data-page="how home" id="how">
     <h2>We start with your mornings, not a listing.</h2>
-    <div>
+    <div class="how-steps">
       <p>Tell us where you need to be and what you can pay. We shortlist areas, then arrange two or three viewings on one afternoon.</p>
       <p>Before you sign, we list every cost and say what is not so good about the building.</p>
       <button type="button" class="solid" data-chat>Talk to Hayy</button>
