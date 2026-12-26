@@ -4,11 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Barr, homes in Dubai (demo)</title>
-<meta name="description" content="Say the home you want in one sentence and see it. A fictional property agency demo by Verlyn Tech.">
-<meta name="theme-color" content="#ffffff">
-<link rel="preload" href="/assets/onest-Dun_Rd-l.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/img/tour/lounge-s.webp" as="fetch" crossorigin>
-  <script type="module" crossorigin src="/assets/homes-D4v8uIh1.js"></script>
+<meta name="description" content="Search homes in Dubai and walk through the rooms before you visit. A fictional property agency demo by Verlyn Tech.">
+<meta name="theme-color" content="#33435c">
+<link rel="preload" href="/assets/jost-ObQm3Zd1.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/homes-C_2kINuY.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
   <link rel="modulepreload" crossorigin href="/assets/preload-helper-BlTxHScW.js">
@@ -17,7 +16,7 @@
   <link rel="modulepreload" crossorigin href="/assets/pano-CaqSqcYf.js">
   <link rel="stylesheet" crossorigin href="/assets/base-D8k4wFZk.css">
 <link rel="stylesheet" crossorigin href="/assets/chat-BpwzQr7E.css">
-  <link rel="stylesheet" crossorigin href="/assets/homes-Drc31CAL.css">
+  <link rel="stylesheet" crossorigin href="/assets/homes-xEFusN4H.css">
   
   <link rel="stylesheet" crossorigin href="/assets/pano-DtmiuUfz.css">
 </head>
@@ -25,56 +24,87 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a class="brand" href="/homes/">Barr</a>
-  <nav class="links" aria-label="Main"><a href="/homes/">Home</a><a href="#model">Walk-through</a><a href="#search">Homes</a><a href="#sell">List your home</a><button type="button" data-chat>Ask us</button></nav>
+  <nav class="links" aria-label="Main"><a href="/homes/">Home</a><a href="#walk">Walk-through</a><a href="#search">Homes</a><a href="#sell">List your home</a><button type="button" data-chat>Ask us</button></nav>
   <button type="button" class="saved-btn" id="savedBtn">Saved <b id="savedN">0</b></button>
-  <details class="menu"><summary>Menu</summary><nav><a href="/homes/">Home</a><a href="#model">Walk-through</a><a href="#search">Homes</a><a href="#sell">List your home</a><a href="#main" data-chat>Ask us</a></nav></details>
+  <details class="menu"><summary>Menu</summary><nav><a href="/homes/">Home</a><a href="#walk">Walk-through</a><a href="#search">Homes</a><a href="#sell">List your home</a><a href="#main" data-chat>Ask us</a></nav></details>
 </header>
 <main id="main">
-  <section data-page="home" class="open" id="walk" aria-labelledby="openTitle">
-    <div class="pano" id="pano"></div>
+  <section data-page="home" class="open" aria-labelledby="openTitle">
+    <picture><source media="(max-width:820px)" srcset="/img/homes/open-phone.webp"><img src="/img/homes/open.webp" alt="Courtyard home with a long pool at dusk" width="2200" height="1280" fetchpriority="high"></picture>
     <div class="open-copy">
-      <h1 id="openTitle">Walk in before you visit</h1>
-      <p>Real rooms, photographed all the way round. Drag to look, tap a door to walk.</p>
-      <div><button type="button" class="solid light" id="enter">Walk through this home</button><a href="#search">Search homes</a></div>
+      <h1 id="openTitle">See your next Dubai home before you visit</h1>
+      <a href="#walk">Walk through one now</a>
     </div>
-    <p class="open-home"><b>The Terrace House</b><span>Dubai Hills, AED 7,900,000</span></p>
   </section>
-  <section data-page="home" id="model" aria-labelledby="modelTitle">
-    <div class="model-copy"><h2 id="modelTitle">Take the roof off</h2><p>See how the rooms fit together, then tap one to stand in it.</p></div>
-    <div class="stage" id="villa"></div>
-    <div class="levels" role="group" aria-label="Part of the house"><button type="button" aria-pressed="true">Outside</button><button type="button" aria-pressed="false">Upstairs</button><button type="button" aria-pressed="false">Ground floor</button></div>
-    <dl class="quick"><div><dt>Bedrooms</dt><dd>2</dd></div><div><dt>Inside</dt><dd>2,700 sq ft</dd></div><div><dt>Pool</dt><dd>Indoor</dd></div><div><dt>Price</dt><dd>AED 7.9m</dd></div></dl>
-  </section>
-  <section data-page="home" class="hero" id="search" aria-label="Search">
-    <h2 id="sentence">I want to buy a villa with 3 or more bedrooms in any area under AED 6m.</h2>
-    <div class="tally"><p><b id="count">0</b> <span id="countWord">homes fit</span></p><button type="button" id="share">Copy this search</button></div>
-  </section>
-  <section data-page="home" id="results" aria-label="Matching homes">
+  <section data-page="home" id="search" aria-labelledby="found">
+    <div class="finder">
+      <div class="fields" id="fields" role="group" aria-label="Search homes"><button type="button" class="tok" data-key="deal" aria-haspopup="dialog"><span>Buy or rent</span><b>buy</b></button><button type="button" class="tok" data-key="type" aria-haspopup="dialog"><span>Home</span><b>villa</b></button><button type="button" class="tok" data-key="area" aria-haspopup="dialog"><span>Area</span><b>any area</b></button><button type="button" class="tok" data-key="beds" aria-haspopup="dialog"><span>Bedrooms</span><b>3 or more</b></button><button type="button" class="tok" data-key="max" aria-haspopup="dialog"><span>Budget</span><b>under AED 6m</b></button></div>
+      <button type="button" class="solid" id="show">Show homes</button>
+    </div>
+    <div class="tally"><div><h2 id="found" aria-live="polite"></h2><p id="summary"></p></div><button type="button" id="share">Copy this search</button></div>
     <p id="nothing" hidden></p>
     <ul id="grid"></ul>
+    <button type="button" class="line" id="more" hidden></button>
     <p class="note">Sample homes, prices and photos for this demo.</p>
   </section>
+  <section data-page="home" id="walk" aria-labelledby="walkTitle">
+    <div class="walk-head"><h2 id="walkTitle">Walk around inside</h2><p>Real rooms, photographed all the way round. Drag to look, tap a door to walk on.</p></div>
+    <div class="view"><div class="pano" id="pano"></div><p class="view-room" aria-hidden="true"><b>Living room</b><span></span></p><button type="button" class="solid light" id="enter">Full screen</button></div>
+    <ul class="rooms" id="rooms" aria-label="Rooms"></ul>
+  </section>
+  <section data-page="home" id="model" aria-labelledby="modelTitle">
+    <div class="model-copy">
+      <h2 id="modelTitle">Take the roof off</h2>
+      <p>The same house as a model. Lift each floor, then tap a room to stand in it.</p>
+      <div class="levels" role="group" aria-label="Part of the house"><button type="button" aria-pressed="true"><b>Outside</b><span>Garden, garage, pool house</span></button><button type="button" aria-pressed="false"><b>Upstairs</b><span>Two bedrooms, bathroom</span></button><button type="button" aria-pressed="false"><b>Ground floor</b><span>Living, dining, terrace, pool</span></button></div>
+      <dl class="quick"><div><dt>The Terrace House</dt><dd>AED 7.9m</dd></div><div><dt>Dubai Hills</dt><dd>2,700 sq ft</dd></div></dl>
+      <button type="button" class="solid" id="modelBook">Book a viewing</button>
+    </div>
+    <div class="stage" id="villa"></div>
+  </section>
   <section data-page="home" id="prices" aria-labelledby="pricesTitle">
-    <div><h2 id="pricesTitle">What your money buys</h2><p>Slide the budget. The bars show how much home it gets you in each area.</p>
-    <label class="budget">Budget <output id="budgetOut"></output><input type="range" id="budget" min="1" max="15" step="0.5" value="4"></label></div>
+    <div class="money"><h2 id="pricesTitle">How much home <output id="budgetOut" for="budget"></output> buys</h2>
+    <label class="budget">Move the budget. A bigger picture means a bigger home.<input type="range" id="budget" min="1" max="10" step="0.5" value="8"></label></div>
     <ul id="buys"></ul>
   </section>
-  <section data-page="sell home" id="sell">
+  <section data-page="home" id="costs" aria-labelledby="costsTitle">
+    <img src="/img/homes/costs.webp" alt="Bright living room with a marble wall and tall windows" width="1500" height="1100" loading="lazy">
     <div>
-      <h2>What could your home sell for?</h2>
-      <p>Three answers give you a rough range. An agent confirms it after seeing the home.</p>
+      <h2 id="costsTitle">The whole cost, not just the price</h2>
+      <label class="budget">Home price <output id="costPrice"></output><input type="range" id="cost" min="1" max="15" step="0.25" value="3"></label>
+      <p class="pay"><b id="costMonth"></b> a month</p>
+      <dl class="fees" id="costFees"></dl>
+      <p class="note">Estimates. Smallest usual deposit, 25 years at 4.25%.</p>
     </div>
-    <form id="sellForm">
-      <label>Area<select name="area"></select></label>
-      <label>Type<select name="type"><option value="apartment">Apartment</option><option value="townhouse">Townhouse</option><option value="villa">Villa</option></select></label>
-      <label>Size in square feet<input name="sqft" inputmode="numeric" value="1400" maxlength="5"></label>
-      <p class="range" aria-live="polite"><span>Sample estimate, not a valuation</span><b id="range"></b></p>
-      <button class="solid" type="submit">Ask an agent to value it</button>
-    </form>
+  </section>
+  <section data-page="sell home" id="sell" aria-labelledby="sellTitle">
+    <div>
+      <h2 id="sellTitle">What could your home sell for?</h2>
+      <p>Three answers give you a rough range. An agent confirms it after seeing the home.</p>
+      <form id="sellForm">
+        <label>Area<select name="area"></select></label>
+        <label>Type<select name="type"><option value="apartment">Apartment</option><option value="townhouse">Townhouse</option><option value="villa">Villa</option></select></label>
+        <label>Size in square feet<input name="sqft" inputmode="numeric" value="1400" maxlength="5"></label>
+        <p class="range" aria-live="polite"><b id="range"></b><span>Sample estimate, not a valuation</span></p>
+        <button class="solid" type="submit">Ask an agent to value it</button>
+      </form>
+    </div>
+    <img src="/img/homes/sell.webp" alt="Modern villa with palm trees and a covered entrance" width="1500" height="1300" loading="lazy">
+  </section>
+  <section data-page="home" id="questions" aria-labelledby="qTitle">
+    <div><h2 id="qTitle">Good to know before you buy</h2><button type="button" class="line" data-chat>Ask something else</button></div>
+    <div id="faq"></div>
+  </section>
+  <section data-page="home" id="visit" aria-labelledby="visitTitle">
+    <img src="/img/homes/visit.webp" alt="" width="2200" height="1000" loading="lazy">
+    <div class="card"><h2 id="visitTitle">Come and see one</h2><p>About 30 minutes. An agent meets you at the door, shows you every room and tells you what needs work.</p>
+      <div class="slots" id="visitSlots" role="group" aria-label="Viewing times"></div>
+      <button type="button" class="solid" id="visitBook">Book this time</button></div>
   </section>
 </main>
 <footer>
-  <p class="big">Barr</p>
+  <p class="brand">Barr</p>
+  <nav aria-label="Footer"><a href="#search">Homes</a><a href="#walk">Walk-through</a><a href="#costs">Buying costs</a><a href="#sell">List your home</a></nav>
   <p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The business, prices and availability are made up. <a href="/property/">See all demos</a></p>
 <nav class="legal-links" aria-label="Policies"><a href="/homes/privacy/">Privacy policy</a><a href="/homes/terms/">Terms</a><a href="/homes/cookies/">Cookies</a><a href="/homes/disclaimer/">Property disclaimer</a></nav>
 </footer>
