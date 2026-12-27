@@ -8,17 +8,15 @@
 <meta name="description" content="Pick a drink, turn it around, change the milk and order it. A fictional coffee shop demo.">
 <meta name="theme-color" content="#3a1e12">
 <link rel="preload" href="/assets/instrument-BbzFLZTg.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="/assets/drinks-C5JVMFuS.js"></script>
+  <script type="module" crossorigin src="/assets/drinks-VY5sgsmR.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/preload-helper-BlTxHScW.js">
   <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
   <link rel="modulepreload" crossorigin href="/assets/chat-jQYo1OqQ.js">
-  <link rel="modulepreload" crossorigin href="/assets/three.module-Bi6_AEP0.js">
-  <link rel="modulepreload" crossorigin href="/assets/stage-fAUSJqVQ.js">
-  <link rel="modulepreload" crossorigin href="/assets/RoundedBoxGeometry-D3D5oz6D.js">
   <link rel="stylesheet" crossorigin href="/assets/base-D8k4wFZk.css">
 <link rel="stylesheet" crossorigin href="/assets/chat-BpwzQr7E.css">
-  <link rel="stylesheet" crossorigin href="/assets/drinks-Cagtxgul.css">
+  <link rel="stylesheet" crossorigin href="/assets/drinks-km63dhwi.css">
   
 </head>
 <body>
@@ -45,8 +43,17 @@
   </section>
 
   <section data-page="menu home" id="menu" class="wrap" aria-labelledby="h-menu">
-    <h2 id="h-menu">Menu</h2>
+    <div class="menu-intro">
+      <img src="/img/drinks/two.webp" loading="lazy" alt="Two freshly poured coffees on the café table" width="900" height="1080">
+      <div><h2 id="h-menu">The coffee bar</h2><p>Seven house drinks. Pick one as it comes or choose your milk, strength and sweetness.</p></div>
+    </div>
     <ul class="tiles" id="tiles"></ul>
+  </section>
+
+  <section data-page="menu" class="bar-visit">
+    <img loading="lazy" src="/img/drinks/iced.webp" width="800" height="640" alt="Cold milk curling through espresso and ice">
+    <div><h2>Over ice</h2><p>Try the Spanish latte for a sweeter finish, or pour your regular over ice for AED 2 more.</p>
+    <a class="go" href="#make" id="ice-pick">Make an iced drink</a></div>
   </section>
 
   <section data-page="make" id="make" class="make" aria-labelledby="h-make">
