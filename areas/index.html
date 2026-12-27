@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Hayy, find your Dubai neighbourhood (demo)</title>
-<meta name="description" content="Start from your commute and your rent, and see which parts of Dubai fit. A fictional rental agency demo by Verlyn Tech.">
-<meta name="theme-color" content="#e8eef0">
+<title>Hayy, homes to rent in Dubai (demo)</title>
+<meta name="description" content="Tell us where you work and what you can pay, and see which parts of Dubai fit. A fictional rental agency demo by Verlyn Tech.">
+<meta name="theme-color" content="#eab9a6">
 <link rel="preload" href="/assets/familjen-CfZa4wxB.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="/assets/areas-RR7SYpcH.js"></script>
+  <script type="module" crossorigin src="/assets/areas-BEyKYbvW.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
   <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
@@ -15,77 +15,107 @@
   <link rel="modulepreload" crossorigin href="/assets/pano-Dr5tVDAT.js">
   <link rel="stylesheet" crossorigin href="/assets/base-D8k4wFZk.css">
 <link rel="stylesheet" crossorigin href="/assets/chat-BpwzQr7E.css">
-  <link rel="stylesheet" crossorigin href="/assets/areas-B4mpcsNj.css">
+  <link rel="stylesheet" crossorigin href="/assets/areas-Dx9cox05.css">
   
   <link rel="stylesheet" crossorigin href="/assets/pano-DtmiuUfz.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
-  <a class="brand" href="/areas/">Hayy<i></i></a>
-  <nav class="links" aria-label="Main"><a href="/areas/">Home</a><a href="#list">Areas</a><a href="#flats">Look inside</a><a href="#free">Free now</a><a href="#cash">Moving costs</a><a href="#how">How we work</a><button type="button" data-chat>Ask us</button></nav>
-  <details class="menu"><summary>Menu</summary><nav><a href="/areas/">Home</a><a href="#list">Areas</a><a href="#flats">Look inside</a><a href="#free">Free now</a><a href="#cash">Moving costs</a><a href="#how">How we work</a><a href="#main" data-chat>Ask us</a></nav></details>
+  <a class="brand" href="/areas/">Hayy</a>
+  <nav class="links" aria-label="Main"><a href="/areas/">Home</a><a href="#list">Areas</a><a href="#free">Homes</a><a href="#flats">Look inside</a><a href="#cash">Moving costs</a><a href="#let">Landlords</a><button type="button" data-chat>Ask us</button></nav>
+  <details class="menu"><summary>Menu</summary><nav><a href="/areas/">Home</a><a href="#list">Areas</a><a href="#free">Homes</a><a href="#flats">Look inside</a><a href="#cash">Moving costs</a><a href="#let">Landlords</a><a href="#main" data-chat>Ask us</a></nav></details>
 </header>
 <main id="main">
-  <div class="finder" data-page="home">
-    <div class="side">
-      <h1>Where could you live?</h1>
-      <form id="controls">
-        <label>I work or study at<select name="place"></select></label>
-        <label>Longest drive<select name="max"><option value="20">20 minutes</option><option value="30" selected>30 minutes</option><option value="40">40 minutes</option><option value="60">60 minutes</option></select></label>
-        <label>Home<select name="size"></select></label>
-        <label>Rent a year, up to<select name="budget"></select></label>
-      </form>
-      <p class="answer" aria-live="polite" id="answer"></p>
-    </div>
-    <div class="mapbox">
-      <svg id="map" role="group" aria-label="Sample map of Dubai. The ranked list below has the same areas."></svg>
-      <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">&minus;</button></div>
-      <div class="clock"><button type="button" id="day" aria-label="Play a weekday"><svg viewBox="0 0 24 24" width="22" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15l12-7.5z"/></svg></button><label><span>Leave at <b id="hourOut">08:00</b> <i id="hourSay"></i></span><input type="range" id="hour" min="6" max="23" step="0.5" value="8"></label></div>
-      <p class="maptag">Simplified map. Sample drive times. Tap an area.</p>
-    </div>
+  <section data-page="home" class="open" aria-labelledby="openTitle">
+    <picture><source media="(max-width:820px)" srcset="/img/areas/open-phone.webp"><img src="/img/areas/open.webp" alt="Sunrise over the towers and road junctions of Dubai" width="2200" height="1467" fetchpriority="high"></picture>
+    <h1 id="openTitle">Rent a home with a shorter drive to work</h1>
+  </section>
+  <div class="search">
+    <form id="controls" aria-label="What you need">
+      <label>I work or study at<select name="place"><option>DIFC</option></select></label>
+      <label>I need<select name="size"><option>1 bedroom</option></select></label>
+      <label>Rent a year, up to<select name="budget"><option>AED 120,000</option></select></label>
+      <label>Longest drive<select name="max"><option value="20">20 minutes</option><option value="30" selected>30 minutes</option><option value="40">40 minutes</option><option value="60">60 minutes</option></select></label>
+      <button type="submit" class="solid" id="go">Show 9 areas</button>
+    </form>
     <section data-page="list home" id="list" aria-labelledby="listTitle">
-      <h2 id="listTitle">What matters to you?</h2>
-      <div id="weights" role="group" aria-label="Sort by what matters"></div>
-      <ol id="rank"></ol>
-      <a class="all" href="#list">See all 15 areas</a>
-      <p class="note">Rents and travel times are samples for this demo.</p>
+      <div class="map-head"><h2 id="listTitle">Pick an hour, see the drive</h2><p>Orange areas fit your rent and your drive. Slide the clock and watch them change with the traffic.</p></div>
+      <div class="map-row">
+        <div class="mapbox">
+          <svg id="map" role="group" aria-label="Sample map of Dubai. The ranked list has the same areas."></svg>
+          <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">&minus;</button></div>
+          <div class="clock"><button type="button" id="day" aria-label="Play a weekday"><svg viewBox="0 0 24 24" width="22" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15l12-7.5z"/></svg></button><label><span>Leave at <b id="hourOut">08:00</b> <i id="hourSay"></i></span><input type="range" id="hour" min="6" max="23" step="0.5" value="8"></label></div>
+        </div>
+        <div class="ranked">
+          <p class="answer" aria-live="polite" id="answer"></p>
+          <div id="weights" role="group" aria-label="Put first what matters to you"></div>
+          <ol id="rank"></ol>
+          <a class="line all" href="#list">See all 15 areas</a>
+          <p class="note">Simplified map. Rents and drive times are samples.</p>
+        </div>
+      </div>
+    </section>
+    <section data-page="free home" id="free" aria-labelledby="freeTitle">
+      <div class="free-top"><div><h2 id="freeTitle">Homes you could rent now</h2><p id="freeSay"></p></div>
+        <div class="arrows"><button type="button" id="prev" aria-label="Previous homes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="next" aria-label="More homes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+      <ul id="freeList" tabindex="-1"></ul>
+      <a class="line all" href="#free">See them all on one page</a>
+    </section>
+    <section data-page="home" id="trip" aria-labelledby="tripTitle">
+      <div class="trip-head"><h2 id="tripTitle">See three homes in one trip</h2><div><p id="tripSay" aria-live="polite"></p><div class="pick" id="tripSlots" role="group" aria-label="When"></div></div></div>
+      <ol id="stops"></ol>
+      <button type="button" class="solid" id="tripBook">Book this trip</button>
     </section>
   </div>
-  <section data-page="flats home" id="flats" aria-labelledby="flatsTitle">
-    <div class="flat-view"><div class="pano" id="pano"></div><p class="drag">Drag to look around</p></div>
+  <section data-page="home" id="flats" aria-labelledby="flatsTitle">
+    <div class="pano" id="pano"></div>
+    <p class="drag">Drag to look around</p>
     <div class="flat-text">
-      <h2 id="flatsTitle">Stand in the flat first</h2>
-      <p>Real 360 degree photos, so you only drive to the ones you like.</p>
+      <h2 id="flatsTitle">Stand in it first</h2>
+      <p>Real rooms, photographed all the way round.</p>
       <div class="pick" id="flatPick" role="group" aria-label="Choose a flat"></div>
       <dl id="flatFacts"></dl>
       <button type="button" class="solid" id="flatAsk">Ask to view this flat</button>
     </div>
   </section>
-  <section data-page="free home" id="free" aria-labelledby="freeTitle">
-    <div class="free-top"><h2 id="freeTitle">Free this week</h2><p id="freeSay"></p></div>
-    <ul id="freeList"></ul>
+  <section data-page="home" id="honest" aria-labelledby="honestTitle">
+    <div class="honest-head"><h2 id="honestTitle">We tell you the bad side too</h2></div>
+    <div class="who" id="names" role="group" aria-label="Choose an area"></div>
+    <figure><img id="placeImg" src="/img/areas/marina-l.webp" alt="" width="1000" height="750" loading="lazy"></figure>
+    <div class="told" id="told" aria-live="polite"></div>
   </section>
-  <section data-page="cost home" id="cash" aria-labelledby="cashTitle">
-    <div><h2 id="cashTitle">How much cash on moving day?</h2><p>The rent is only part of it. Move the slider and see the whole amount before you view anything.</p></div>
-    <form id="quick">
-      <label>Rent a year <output id="qRent"></output><input type="range" name="rent" min="30000" max="300000" step="5000" value="95000"></label>
-      <fieldset><legend>Number of cheques</legend><div class="pick" id="qCheques"></div></fieldset>
-      <p class="big-total" aria-live="polite"><span>You need about</span><b id="qTotal"></b></p>
-      <div class="stack" id="qStack" aria-hidden="true"></div><dl class="costs" id="qRows"></dl>
-      <p class="note">Sample estimates for a flat without furniture.</p>
-    </form>
+  <section data-page="home" id="cash" aria-labelledby="cashTitle">
+    <div class="cash-head"><h2 id="cashTitle">What you pay on moving day</h2>
+      <form id="quick">
+        <label>Rent a year <output id="qRent"></output><input type="range" name="rent" min="30000" max="300000" step="5000" value="95000"></label>
+        <fieldset><legend>Number of cheques</legend><div class="pick" id="qCheques"></div></fieldset>
+      </form></div>
+    <p class="big-total" aria-live="polite"><b id="qTotal"></b></p>
+    <dl class="blocks" id="qRows"></dl>
+    <p class="note">Sample estimates for a flat without furniture.</p>
   </section>
-  <section data-page="how home" id="how">
-    <h2>We start with your mornings, not a listing.</h2>
-    <div class="how-steps">
-      <p>Tell us where you need to be and what you can pay. We shortlist areas, then arrange two or three viewings on one afternoon.</p>
-      <p>Before you sign, we list every cost and say what is not so good about the building.</p>
-      <button type="button" class="solid" data-chat>Talk to Hayy</button>
+  <section data-page="let home" id="let" aria-labelledby="letTitle">
+    <img src="/img/areas/let.webp" alt="Dining corner with two green chairs and a vase of branches" width="1300" height="1130" loading="lazy">
+    <div>
+      <h2 id="letTitle">Own a flat? Let us rent it out</h2>
+      <p>Pick the area and size to see a rough yearly rent. An agent confirms it after a visit.</p>
+      <form id="letForm">
+        <label>Area<select name="area"></select></label>
+        <label>Size<select name="size"></select></label>
+        <p class="range" aria-live="polite"><b id="letRange"></b><span id="letSay"></span></p>
+        <button class="solid" type="submit">Talk to an agent</button>
+      </form>
     </div>
+  </section>
+  <section data-page="home" id="questions" aria-labelledby="qTitle">
+    <div><h2 id="qTitle">Before you sign</h2><button type="button" class="line" data-chat>Ask something else</button></div>
+    <div id="faq"></div>
   </section>
 </main>
 <footer>
+  <p class="brand">Hayy</p>
+  <nav aria-label="Footer"><a href="#list">Areas</a><a href="#free">Homes</a><a href="#cash">Moving costs</a><a href="#let">Landlords</a></nav>
   <p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The business, prices and availability are made up. <a href="/property/">See all demos</a></p>
 <nav class="legal-links" aria-label="Policies"><a href="/areas/privacy/">Privacy policy</a><a href="/areas/terms/">Terms</a><a href="/areas/cookies/">Cookies</a><a href="/areas/disclaimer/">Property disclaimer</a></nav>
 </footer>
