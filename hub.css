@@ -33,3 +33,5 @@ footer p:first-child{max-width:40em}
 @media(max-width:820px){.intro,.bots{grid-template-columns:1fr}.intro{gap:18px;padding-block:44px 28px}
 .row,.row.n2,.row.n5{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:-16px;padding-inline:16px;scroll-padding:16px}.row::-webkit-scrollbar{display:none}
 .row li{flex:0 0 82%;scroll-snap-align:start}}
+
+@media(min-width:821px){.n7 li:nth-last-child(-n+2){grid-column:span 3}}
