@@ -9,7 +9,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23c2185b'/%3E%3Cpath d='M8 23V15a8 8 0 0 1 16 0v8z' fill='%23fdf3ee'/%3E%3C/svg%3E">
 <link rel="preload" href="/assets/gabarito-ZpvQqcqY.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/img/bakery/cake-still.webp" as="image">
-  <script type="module" crossorigin src="/assets/bakery-jtZSXPvE.js"></script>
+  <script type="module" crossorigin src="/assets/bakery-8fyJ_uLn.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
   <link rel="modulepreload" crossorigin href="/assets/preload-helper-BlTxHScW.js">
@@ -17,7 +17,7 @@
   <link rel="modulepreload" crossorigin href="/assets/chat-jQYo1OqQ.js">
   <link rel="stylesheet" crossorigin href="/assets/base-D8k4wFZk.css">
 <link rel="stylesheet" crossorigin href="/assets/chat-BpwzQr7E.css">
-  <link rel="stylesheet" crossorigin href="/assets/bakery-Ci7j1l3Z.css">
+  <link rel="stylesheet" crossorigin href="/assets/bakery-DAIX0W32.css">
   
 </head>
 <body>
@@ -31,7 +31,7 @@
 <section data-page="home" class="hero">
   <div class="hero-copy"><h1>Cake first.<br>Then talk.</h1><p>A bakery café in Khalifa City, Abu Dhabi. Cakes to order, pastries and coffee all day.</p>
     <p class="acts"><a class="btn" href="#cake">Make your cake</a><a class="btn lime" href="#box">Fill a box</a></p></div>
-  <div class="arch"><img src="/img/bakery/hero.webp" width="800" height="960" fetchpriority="high" alt="A tall pink cake with white chocolate and strawberries"></div>
+  <div class="show"><div class="arch"><div class="slot" id="slotHero"></div></div><div class="flavours" role="group" aria-label="Change the icing"></div></div>
 </section>
 
 <section data-page="home" class="peek" aria-label="From the counter"><a href="#oven"><img src="/img/bakery/croissant.webp" width="320" height="320" loading="lazy" alt=""><b>Still warm</b><span>See what is out of the oven</span></a><a href="#box"><img src="/img/bakery/cardamom.webp" width="320" height="320" loading="lazy" alt=""><b>Fill a box</b><span>Six or twelve, you choose</span></a><a href="#visit"><img src="/img/bakery/peony.webp" width="320" height="320" loading="lazy" alt=""><b>Come by</b><span>Tuesday to Sunday, 7 am to 9 pm</span></a></section>
@@ -40,7 +40,7 @@
   <h2>Make your cake</h2>
   <div class="stage-wrap">
     <div class="cakestage">
-      <div class="preview"><div class="bar"><div class="angles"><button type="button" aria-pressed="true">Whole cake</button><button type="button" aria-pressed="false">Inside</button></div><p class="hint" id="hint">Drag to turn it</p></div><div class="cake3d" id="cake3d" role="img"></div><canvas id="art" width="506" height="506" role="img" hidden></canvas></div>
+      <div class="preview"><div class="bar"><div class="angles"><button type="button" aria-pressed="true">Whole cake</button><button type="button" aria-pressed="false">Inside</button></div><p class="hint" id="hint">Drag to turn it</p></div><div class="slot" id="slotMaker"><div class="cake3d" id="cake3d" role="img"></div></div><canvas id="art" width="506" height="506" role="img" hidden></canvas></div>
       <p class="tag" aria-live="polite"><b id="price"></b><span id="when"></span></p></div>
   </div>
   <form class="options" id="form">
