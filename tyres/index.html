@@ -3,46 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Dolab, tyres in Mussafah. Find your size and the price</title>
-<meta name="description" content="Choose your car, see three tyres with fitted prices, and book the shop or our van. A fictional demo.">
+<title>Dolab Auto Service · Mussafah, Abu Dhabi</title>
+<meta name="description" content="Compare maintenance, diagnostics and fitted tyre prices. Request a visit to our Mussafah workshop. A fictional demo.">
 <meta name="theme-color" content="#0e0f11">
 <link rel="preload" href="/assets/hanken-CaVRRdDk.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="/assets/tyres-B6tjdql4.js"></script>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/anton-BN8C3kLj.woff2">
+  <script type="module" crossorigin src="/assets/tyres-DuobSTQ0.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
   <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
   <link rel="modulepreload" crossorigin href="/assets/chat-jQYo1OqQ.js">
   <link rel="stylesheet" crossorigin href="/assets/base-D8k4wFZk.css">
 <link rel="stylesheet" crossorigin href="/assets/chat-BpwzQr7E.css">
-  <link rel="stylesheet" crossorigin href="/assets/tyres-4CF5mRaS.css">
+  <link rel="stylesheet" crossorigin href="/assets/tyres-BShT8uIF.css">
   
+  <link rel="stylesheet" crossorigin href="/assets/identity-Dx36eyrB.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
-  <a class="brand" href="/tyres/">Dolab</a>
-  <nav class="links" aria-label="Main"><a href="/tyres/">Home</a><a href="#choices">Tyres</a><a href="#quick">Quick jobs</a><a href="#date">Tyre age</a><a href="#book">Book</a></nav>
-  <details class="menu"><summary>Menu</summary><nav aria-label="Main"><a href="/tyres/">Home</a><a href="#choices">Tyres</a><a href="#quick">Quick jobs</a><a href="#date">Tyre age</a><a href="#book">Book</a></nav></details>
+  <a class="brand" href="/tyres/">Dolab Auto</a><a class="mobile-book" href="#book">Book<span> a service</span></a>
+  <nav class="links" aria-label="Main"><a href="/tyres/">Home</a><a href="#services">Services</a><a href="#choices">Tyres</a><a href="#visit">Visit us</a><a href="#book">Book a service</a></nav>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Main"><a href="/tyres/">Home</a><a href="#services">Services</a><a href="#choices">Tyres</a><a href="#visit">Visit us</a><a href="#book">Book a service</a></nav></details>
 </header>
 <main id="main">
   <section data-page="home" class="hero" aria-labelledby="h1">
-    <picture><source media="(max-width:760px)" srcset="/img/tyres/hero-phone.webp" width="900" height="900"><img src="/img/tyres/hero.webp" width="1920" height="1200" fetchpriority="high" alt="A black car tyre on a steel wheel, lit from one side"></picture>
+    <picture>
+      <source media="(max-width:760px)" srcset="/img/tyres/lift-mobile.webp">
+      <img src="/img/tyres/lift.webp" width="1774" height="887" fetchpriority="high" alt="Graphite coupe raised on a lift at Dolab Auto">
+    </picture>
     <div class="pick">
-      <h1 id="h1">New tyres, fitted today</h1>
-      <p>Choose your car and see the full price.</p>
-      <label class="car">Your car<select id="car"><option value="">Choose a car</option></select></label>
-      <fieldset class="size"><legend>Or your tyre size</legend><select id="w" aria-label="Width"></select><select id="p" aria-label="Side wall"></select><select id="r" aria-label="Wheel"></select></fieldset>
-      <a class="go" href="#choices">See prices from AED <span id="from"></span></a>
+      <h1 id="h1">Car service<br>in Mussafah<span>.</span></h1>
+      <div class="actions"><a href="#book" class="go">Book a service</a><a class="more" href="#services">View prices</a></div>
     </div>
   </section>
-
-  <section data-page="home" id="choices" class="wrap" aria-labelledby="h-choices">
+  <section class="wrap" data-page="services home" id="services">
+    <div class="intro"><h2>Workshop services</h2>
+    <p class="lead">Prices include labour and VAT. We confirm parts and costs with you before starting work.</p><button type="button" data-chat>Ask the workshop</button></div>
+    <div id="jobs"></div>
+    <a href="#choices" class="tyre-link"><img loading="lazy" src="/img/tyres/hero-phone.webp" width="120" height="100" alt=""><span>Need new tyres?<small>Find your size and compare fitted prices</small></span>↗</a>
+  </section>
+  <section data-page="choices" id="choices" class="wrap">
+    <h2>Find your tyres</h2>
+    <p class="lead">Check the size on your tyre sidewall against the suggested fit.</p>
+    <div class="fit"><label class="car">Your car<select id="car"><option value="">Choose a car</option></select></label>
+      <fieldset class="size"><legend>Or your tyre size</legend><select id="w" aria-label="Width"></select><select id="p" aria-label="Side wall"></select><select id="r" aria-label="Wheel"></select></fieldset>
+    </div>
     <h2 id="h-choices">Tyres for <span data-size></span></h2>
     <p class="lead">Fitting, balancing and taking the old tyre away are included.</p>
     <div class="cards" id="tiers"></div>
   </section>
 
-  <section data-page="quick home" id="quick" class="wrap" aria-labelledby="h-quick">
+  <section data-page="choices" id="quick" class="wrap" aria-labelledby="h-quick">
     <h2 id="h-quick">Quick jobs</h2>
     <p class="lead">Drive in and wait. Most take less than an hour.</p>
     <ul class="cards jobs">
@@ -53,7 +65,7 @@
     </ul>
   </section>
 
-  <section data-page="date home" id="date" class="wrap half" aria-labelledby="h-date">
+  <section data-page="choices" id="date" class="wrap half" aria-labelledby="h-date">
     <img src="/img/tyres/hands.webp" width="700" height="700" loading="lazy" alt="Gloved hands holding a tyre on a car">
     <div>
       <h2 id="h-date">How old are your tyres?</h2>
@@ -64,25 +76,44 @@
     </div>
   </section>
 
-  <section data-page="book" id="book" class="wrap half" aria-labelledby="h-book">
-    <img src="/img/tyres/machine.webp" width="1100" height="800" loading="lazy" alt="A tyre being fitted to a rim on the machine">
+  <section class="wrap gallery" id="gallery" data-page="home visit">
+    <h2>Inside the workshop</h2>
+    <div class="photos">
+      <img loading="lazy" src="/img/tyres/bays.webp" alt="Service bays" width="875" height="430">
+      <img loading="lazy" src="/img/tyres/tools.webp" alt="Workshop tools" width="875" height="430">
+      <img loading="lazy" src="/img/tyres/coupe.webp" alt="A coupe in the workshop" width="875" height="430">
+    </div>
+  </section>
+  <section data-page="visit home" id="visit" class="wrap half">
+    <img loading="lazy" src="/img/tyres/disc.webp" width="875" height="430" alt="Brake disc and caliper">
+    <div><h2>Visit Dolab</h2><p class="lead">M-14, Mussafah Industrial Area<br>Abu Dhabi, UAE</p>
+    <dl><div><dt>Saturday – Thursday</dt><dd>8 am – 9 pm</dd></div><div><dt>Friday</dt><dd>2 pm – 9 pm</dd></div></dl>
+    <a class="go" href="#book">Request a visit</a>
+    <a class="more" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Mussafah+M14+Abu+Dhabi">See M-14 on Google Maps ↗</a></div>
+  </section>
+  <section data-page="book" id="book" class="wrap">
+    <h2>Book a service</h2>
     <form id="form">
-      <h2 id="h-book">Book your tyres</h2>
-      <fieldset class="where"><legend>Where</legend>
-        <label><input type="radio" name="place" value="At the shop in Mussafah" checked><span><b>At our shop</b>Mussafah M-14</span></label>
-        <label><input type="radio" name="place" value="Van comes to me"><span><b>Van to you</b>+ AED 75</span></label>
-      </fieldset>
-      <fieldset class="row" id="days"><legend>Day</legend></fieldset>
-      <fieldset class="row" id="times"><legend>Time</legend></fieldset>
-      <p class="sum" id="sum" aria-live="polite"></p>
-      <button class="go" type="submit">Finish booking in chat</button>
+      <div class="fields">
+        <label>Service<select id="job"></select></label>
+        <label>Car and year<input id="vehicle" required maxlength="65" pattern=".*\S.*" placeholder="e.g. Toyota Camry 2021"></label>
+        <label>Mileage in km (optional)<input id="mileage" inputmode="numeric" maxlength="7" pattern="[0-9]{1,7}" placeholder="e.g. 65000"></label>
+        <label>What have you noticed? (optional)<textarea id="notes" rows="2" maxlength="220" placeholder="Describe a noise, warning light or other concern"></textarea></label>
+      </div>
+      <div class="fields">
+        <fieldset class="row" id="days"><legend>Preferred day</legend></fieldset>
+        <fieldset class="row" id="times"><legend>Drop-off time · UAE</legend></fieldset>
+        <div class="sum" id="sum" aria-live="polite"></div>
+        <button class="go" type="submit">Add contact details</button>
+        <small>Finish in chat. The workshop confirms your time and final quote by phone.</small>
+      </div>
     </form>
   </section>
 </main>
 <footer>
-  <p class="brand">Dolab</p>
-  <p>Musaffah industrial area M-14, Abu Dhabi. Saturday to Thursday 8:00 to 21:00, Friday 14:00 to 21:00.</p>
-  <p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The business, prices and availability are made up. Photos from <a href="https://unsplash.com/license">Unsplash</a>. <a href="/garages/">See all demos</a></p>
+  <p class="brand">Dolab Auto</p>
+  <p>Mussafah industrial area M-14, Abu Dhabi. Saturday to Thursday 8:00 to 21:00, Friday 14:00 to 21:00.</p>
+  <p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The business, prices and availability are made up. Tyre photos from <a href="https://unsplash.com/license">Unsplash</a>. <a href="/garages/">See all demos</a></p>
 <nav class="legal-links" aria-label="Policies"><a href="/tyres/privacy/">Privacy policy</a><a href="/tyres/terms/">Terms</a><a href="/tyres/cookies/">Cookies</a><a href="/tyres/warranty/">Repair warranty</a></nav>
 </footer>
 <a class="demo-tag" href="/garages/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
