@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Sidra Villas, twelve homes by the sea in Abu Dhabi</title>
+<meta name="description" content="Open the villa floor by floor, walk in, choose a plot and see the payment plan. A fictional property developer demo.">
+<meta name="theme-color" content="#f0b98a">
+<link rel="preload" href="/assets/tenor-Bloz8C9r.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/sidra-hNDArquX.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/motion-BfYkR1VW.js">
+  <link rel="modulepreload" crossorigin href="/assets/inbox-CLsJTdcV.js">
+  <link rel="modulepreload" crossorigin href="/assets/chat-CKn6BjCs.js">
+  <link rel="modulepreload" crossorigin href="/assets/show-BDOO23fx.js">
+  <link rel="stylesheet" crossorigin href="/assets/base-D8k4wFZk.css">
+<link rel="stylesheet" crossorigin href="/assets/chat-BpwzQr7E.css">
+  <link rel="stylesheet" crossorigin href="/assets/sidra-Bn1j-mgV.css">
+  
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="/sidra/">Sidra</a>
+  <nav class="links" aria-label="Main"><a href="#plans">Floor plans</a><a href="#plots">Plots</a><a href="#pay">Payment plan</a><a href="#place">Location</a></nav>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Main"><a href="#plans">Floor plans</a><a href="#plots">Plots</a><a href="#pay">Payment plan</a><a href="#place">Location</a></nav></details>
+</header>
+<main id="main">
+  <section class="film" data-film="villa" data-frames="151" aria-label="Walk through the villa">
+    <div class="film-pin">
+      <div class="sky dusk" id="dusk" aria-hidden="true"></div><div class="sky night" id="night" aria-hidden="true"></div>
+      <div class="word behind" id="title" aria-hidden="true"><span>Sid</span><span>ra</span></div>
+      <picture class="film-poster"><source media="(max-aspect-ratio: 85/100)" srcset="/film/villa/t/0.webp"><img src="/film/villa/w/0.webp" alt="A two floor villa with tall glass walls, palms and a garden at sunset" fetchpriority="high"></picture>
+      <div class="beat hero" data-at="0,0.15"><h1>Twelve villas, one quiet beach</h1><p>Four bedrooms, a pool and the sea at the end of the street. From AED 4.95 million.</p><a class="go" href="#plots">See the plots</a></div>
+      <div class="beat floors" data-at="0.33,0.52"><h2>Take it apart</h2><dl><div><dt>Roof</dt><dd>Solar panels and a store, 118 m²</dd></div><div><dt>First floor</dt><dd>Three bedrooms and a long terrace, 164 m²</dd></div><div><dt>Ground floor</dt><dd>Living, dining, kitchen and a guest room, 176 m²</dd></div></dl></div>
+      <div class="beat eve" data-at="0.65,0.75"><h2>Home before the lights come on</h2></div>
+      <div class="beat room" data-at="0.84,0.93"><h2>Living room</h2><p>8.2 by 7.6 m, with a 3.3 m ceiling</p></div>
+      <div class="beat room" data-at="0.95,1"><h2>The whole wall slides open</h2><p>Six glass panels between you and the pool</p></div>
+    </div>
+  </section>
+
+  <section class="plans" id="plans" aria-labelledby="h-plans"><div class="wrap">
+    <div class="side"><h2 id="h-plans">Pick a floor, then a room</h2><fieldset class="opts" id="floor"><legend class="sr">Floor</legend></fieldset><div class="fact" aria-live="polite"><h3 id="room-name"></h3><p id="room-size" class="num"></p><p id="room-what"></p></div></div>
+    <div class="sheet" id="sheet" data-scrub='{"y":110,"scale":0.9}'></div>
+  </div></section>
+
+  <section class="hours" aria-labelledby="h-hours"><div class="view" id="view">
+    <div class="sky noon"></div><div class="sky dusk"></div><div class="sky night"></div>
+    <img src="/film/villa/hour-0.webp" width="1760" height="1100" loading="lazy" alt="The villa at noon"><img src="/film/villa/hour-1.webp" width="1760" height="1100" loading="lazy" alt="The villa at sunset"><img src="/film/villa/hour-2.webp" width="1760" height="1100" loading="lazy" alt="The villa at night with the lights on">
+    <div class="dial"><h2 id="h-hours">See it at <output id="hour-out">12:00 pm</output></h2><label class="sr" for="hour">Time of day</label><input id="hour" type="range" min="0" max="200" value="0"></div>
+  </div></section>
+
+  <section class="plots" id="plots" aria-labelledby="h-plots"><div class="wrap">
+    <div><h2 id="h-plots">Choose a plot</h2><p>Seven are free today. The first row is on the sand, the second is a one minute walk.</p>
+      <div class="chosen" aria-live="polite"><h3 id="plot-name"></h3><p id="plot-what"></p><p class="price num" id="plot-price"></p></div>
+      <button class="go" type="button" id="hold">Hold this plot for 48 hours</button></div>
+    <div class="map" data-scrub='{"y":120,"rotation":4}' id="map" role="group" aria-label="Site plan, twelve plots"></div>
+  </div></section>
+
+  <section class="pay" id="pay" aria-labelledby="h-pay"><div class="wrap">
+    <h2 id="h-pay">What you would pay, and when</h2>
+    <div class="pay-in"><label class="field">First payment: <output id="first-out"></output><input id="first" type="range" min="10" max="30" step="5" value="10"></label><label class="field">Monthly while we build: <output id="month-out"></output><input id="month" type="range" min="0.5" max="2" step="0.25" value="1"></label></div>
+    <div class="bar" id="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+    <dl class="num" id="plan" aria-live="polite"></dl>
+    <p class="small">For plot <span id="pay-plot"></span>. Sample figures. Land department fees are separate.</p>
+    <button class="go" type="button" id="send-plan">Send me this plan</button>
+  </div></section>
+
+  <section class="place" id="place" aria-labelledby="h-place"><div class="wrap"><h2 id="h-place">Close to the city, out of its noise</h2>
+    <ul><li><b class="num">1 min</b>to the beach on foot</li><li><b class="num">9 min</b>to the nearest school</li><li><b class="num">24 min</b>to the Corniche</li><li><b class="num">28 min</b>to Zayed International Airport</li></ul>
+    <p>The show villa is open every day from 10 am to 8 pm. Come at sunset if you can.</p><button class="go" type="button" data-chat>Book a visit</button></div></section>
+</main>
+<footer class="foot"><div class="wrap"><p class="big" aria-hidden="true">Sidra</p>
+<p class="concept">Fictional concept by <a href="https://verlyntech.com">Verlyn Tech</a>. The project, plots, prices and drive times are made up. <a href="/3d-homepages/">See all demos</a></p>
+<nav aria-label="Footer"><a href="#plans">Floor plans</a><a href="#plots">Plots</a><a href="#pay">Payment plan</a><a href="#place">Location</a></nav></div><nav class="legal-links" aria-label="Policies"><a href="/sidra/privacy/">Privacy policy</a><a href="/sidra/terms/">Terms</a><a href="/sidra/cookies/">Cookies</a><a href="/sidra/sales-notice/">Sales notice</a></nav>
+</footer>
+<a class="demo-tag" href="/3d-homepages/" aria-label="Demo site, not a real business. See all demos">Demo site<span>, not a real business</span></a>
+</body>
+</html>
